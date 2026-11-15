@@ -27485,3 +27485,19 @@ PATHS: 2601 -> 2591 (+150, -160)
 SIZE: 21.0 GiB -> 20.7 GiB (-325 MiB)
 
 NOTE: 2 hidden (--full to show)
+
+---
+
+15/11/26 09:24:47 PM IST
+<<< /nix/store/lwxai71z8a9v8i9sk2vi2m4ll5nifmg2-nixos-system-sagittarius-26.11.20261111.d4f25a3
+>>> /nix/store/dj969zpb5al585vp1671gj94vw6qq2j9-nixos-system-sagittarius-26.11.20261111.d4f25a3
+
+REMOVED (3)
+[R.] com.vicinae.vicinae.json         <none>
+[R.] librewolf-native-messaging-hosts <none>
+[R.] mozilla-native-messaging-hosts   <none>, -19.5 KiB
+
+PATHS: 2591 -> 2587 (+26, -30)
+SIZE: 20.7 GiB -> 20.7 GiB (-25.6 KiB)
+
+NOTE: 1 hidden (--full to show)
