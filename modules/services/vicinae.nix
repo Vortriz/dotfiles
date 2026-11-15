@@ -10,6 +10,7 @@
             programs.vicinae = {
                 enable = true;
                 systemd.enable = true;
+                enableFirefoxIntegration = false;
             };
 
             home.packages = with pkgs; [ doi2bib3 ];

@@ -65,33 +65,47 @@
             };
         };
 
-        home = { pkgs, ... }: {
-            stylix = {
-                enable = true;
-                autoEnable = false;
+        home =
+            {
+                config,
+                pkgs,
+                ...
+            }:
+            {
+                stylix = {
+                    enable = true;
+                    autoEnable = false;
 
-                targets = {
-                    gtk.enable = true;
-                    kde.enable = false; # doesnt work for qt6 for now
+                    targets = {
+                        gtk.enable = true;
+                        kde.enable = false; # doesnt work for qt6 for now
+                    };
+                };
+
+                home = {
+                    pointerCursor = {
+                        enable = true;
+                        package = pkgs.bibata-cursors;
+                        name = "Bibata-Modern-Classic";
+                        size = 24;
+                    };
+
+                    # xdg-ninja-ness
+                    file = {
+                        ".icons/default/index.theme".enable = false;
+                        ".icons/${config.home.pointerCursor.name}".enable = false;
+                    };
+                };
+
+                gtk = {
+                    enable = true;
+                    gtk2.enable = false;
+
+                    iconTheme = {
+                        package = pkgs.adwaita-icon-theme;
+                        name = "Adwaita";
+                    };
                 };
             };
-
-            home.pointerCursor = {
-                enable = true;
-                package = pkgs.bibata-cursors;
-                name = "Bibata-Modern-Classic";
-                size = 24;
-            };
-
-            gtk = {
-                enable = true;
-                gtk2.enable = false;
-
-                iconTheme = {
-                    package = pkgs.adwaita-icon-theme;
-                    name = "Adwaita";
-                };
-            };
-        };
     };
 }

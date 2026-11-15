@@ -23,6 +23,10 @@
                     ] (_: browser);
             };
 
-            home.sessionVariables.BROWSER = "firefox";
+            home = {
+                # xdg-ninja-ness
+                file.".mozilla/native-messaging-hosts".enable = lib.mkForce false;
+                sessionVariables.BROWSER = "firefox";
+            };
         };
 }
