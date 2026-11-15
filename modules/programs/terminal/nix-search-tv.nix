@@ -1,4 +1,4 @@
-{ inputs, ... }: {
+{
     unify.home =
         {
             lib,
@@ -6,7 +6,14 @@
             ...
         }:
         let
-            ns = inputs.nix-search-tv-script |> builtins.readFile |> pkgs.writeShellScriptBin "ns";
+            ns = pkgs.writeShellApplication {
+                name = "ns";
+                runtimeInputs = with pkgs; [
+                    fzf
+                    nix-search-tv
+                ];
+                text = builtins.readFile ../../../scripts/nix-search-tv/script.sh;
+            };
         in
         {
             home.packages = [

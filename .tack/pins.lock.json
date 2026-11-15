@@ -6,13 +6,11 @@
     "home-manager": "github:nix-community/home-manager",
     "niri": "git+https://codeberg.org/bananad3v/niri-nix",
     "nix-index-database": "github:nix-community/nix-index-database",
-    "nix-search-tv-script": "https://raw.githubusercontent.com/Vortriz/nix-search-tv/refs/heads/main/nixpkgs.sh",
     "nixos-hardware": "github:NixOS/nixos-hardware",
     "nixos-plymouth": "github:qboileau/nixos-load-plymouth",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
     "shyfox": "github:Vortriz/ShyFox",
     "silentSDDM": "github:uiriansan/SilentSDDM",
-    "starship-nerd-font-symbols": "https://starship.rs/presets/toml/nerd-font-symbols.toml",
     "stylix": "github:nix-community/stylix",
     "systems": "github:nix-systems/x86_64-linux",
     "tack": "github:manic-systems/tack",
@@ -68,12 +66,6 @@
     "narHash": "sha256-iGNtQnUZsi+v6/4NbtYr+dsmASa6GkzXtUcTpE8F3mE=",
     "lastModified": 1794132860
   },
-  "nix-search-tv-script": {
-    "type": "fixed",
-    "url": "https://raw.githubusercontent.com/Vortriz/nix-search-tv/refs/heads/main/nixpkgs.sh",
-    "sha256": "sha256-3Mw3HI9lQQ+/cEHmqey3Rux2VVXGvpSSAvptuav7474=",
-    "unpack": "file"
-  },
   "nixos-hardware": {
     "type": "github",
     "owner": "NixOS",
@@ -117,12 +109,6 @@
     "rev": "d179078e88cde18195b82841d3e879949b06faa8",
     "narHash": "sha256-0bYPQwI4+vkIGMHMBgawx1lpoV8XFpGhDyZFXM6T5b4=",
     "lastModified": 1793825007
-  },
-  "starship-nerd-font-symbols": {
-    "type": "fixed",
-    "url": "https://starship.rs/presets/toml/nerd-font-symbols.toml",
-    "sha256": "sha256-NikTdNoPtPtModrvqJiGL6AObzLSYauCz/Fk7hxrjOc=",
-    "unpack": "file"
   },
   "stylix": {
     "type": "github",

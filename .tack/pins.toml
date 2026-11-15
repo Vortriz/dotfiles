@@ -101,16 +101,6 @@ url = "github:Vortriz/vpkgs"
 
 
 # Non-flake
-[inputs.nix-search-tv-script]
-url = "https://raw.githubusercontent.com/Vortriz/nix-search-tv/refs/heads/main/nixpkgs.sh"
-type = "fixed"
-unpack = "file"
-
 [inputs.shyfox]
 url = "github:Vortriz/ShyFox"
 type = "fetch"
-
-[inputs.starship-nerd-font-symbols]
-url = "https://starship.rs/presets/toml/nerd-font-symbols.toml"
-type = "fixed"
-unpack = "file"
