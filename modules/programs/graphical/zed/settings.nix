@@ -91,6 +91,10 @@
                             ];
                             formatter = "language_server";
                         };
+                        TOML = {
+                            formatter = "language_server";
+                            language_servers = [ "tombi" ];
+                        };
                     };
                     load_direnv = "direct";
                     minimap = {

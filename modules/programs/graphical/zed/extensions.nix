@@ -22,6 +22,7 @@
                     "quarto"
                     "scss"
                     "svelte"
+                    "tombi"
                     "toml"
                     "typst"
                     "xml"
@@ -29,72 +30,57 @@
                 ];
 
                 extraPackages = with pkgs; [
-                    kdePackages.qtdeclarative
+                    # keep-sorted start block=yes
+                    bash-language-server
+                    deno
+                    harper
+                    just-lsp
+                    lemminx
+                    lua-language-server
+                    nil
+                    nixd
+                    package-version-server
+                    ruff
+                    rust-analyzer
+                    tailwindcss-language-server
+                    texlab
+                    tinymist
+                    tombi
+                    ty
+                    yaml-language-server
+                    # keep-sorted end
                 ];
 
                 userSettings = {
                     auto_install_extensions = lib.attrsets.genAttrs extensions (_: false);
 
-                    lsp =
-                        (
-                            [
-                                # keep-sorted start
-                                "just-lsp"
-                                "lua-language-server"
-                                "nil"
-                                "nixd"
-                                "package-version-server"
-                                "rust-analyzer"
-                                "svelte-language-server"
-                                "tailwindcss-language-server"
-                                "texlab"
-                                "tinymist"
-                                "ty"
-                                # keep-sorted end
-                            ]
-                            |> map (name: {
-                                ${name}.binary = {
-                                    path = lib.getExe pkgs.${name};
-                                };
-                            })
-                            |> lib.mergeAttrsList
-                        )
-                        // {
-                            # keep-sorted start block=yes
-                            astro-language-server.binary = {
-                                path = lib.getExe pkgs.astro-language-server;
-                                arguments = [ "--stdio" ];
-                            };
-                            harper-ls.binary = {
-                                path = lib.getExe pkgs.harper;
-                                arguments = [ "--stdio" ];
-                            };
-                            qmljs.binary = {
-                                path = lib.getExe' pkgs.kdePackages.qtdeclarative "qmlls";
-                                arguments = [ "-E" ];
-                            };
-                            ruff.binary = {
-                                path = lib.getExe pkgs.ruff;
-                                arguments = [ "server" ];
-                            };
-                            tombi.binary = {
-                                path = lib.getExe pkgs.tombi;
-                                arguments = [ "lsp" ];
-                            };
-                            tailwindcss-language-server.binary = {
-                                path = lib.getExe pkgs.tailwindcss-language-server;
-                                arguments = [ "--stdio" ];
-                            };
-                            ty.binary = {
-                                path = lib.getExe pkgs.ty;
-                                arguments = [ "server" ];
-                            };
-                            deno.binary = {
-                                path = lib.getExe pkgs.deno;
-                                arguments = [ "lsp" ];
-                            };
-                            # keep-sorted end
+                    lsp = {
+                        # keep-sorted start block=yes
+                        astro-language-server.binary = {
+                            # not sure why putting only in extraPackages does not work
+                            path = lib.getExe pkgs.astro-language-server;
+                            arguments = [ "--stdio" ];
                         };
+                        vscode-css-language-server.binary = {
+                            path = lib.getExe' pkgs.vscode-langservers-extracted "vscode-css-language-server";
+                            arguments = [ "--stdio" ];
+                        };
+                        vscode-html-language-server.binary = {
+                            path = lib.getExe' pkgs.vscode-langservers-extracted "vscode-html-language-server";
+                            arguments = [ "--stdio" ];
+                        };
+                        vscode-json-language-server.binary = {
+                            path = lib.getExe' pkgs.vscode-langservers-extracted "vscode-json-language-server";
+                            arguments = [ "--stdio" ];
+                        };
+                        deno.binary.arguments = [ "lsp" ];
+                        harper-ls.binary.arguments = [ "--stdio" ];
+                        ruff.binary.arguments = [ "server" ];
+                        tailwindcss-language-server.binary.arguments = [ "--stdio" ];
+                        tombi.binary.arguments = [ "lsp" ];
+                        ty.binary.arguments = [ "server" ];
+                        # keep-sorted end
+                    };
                 };
             };
         };
