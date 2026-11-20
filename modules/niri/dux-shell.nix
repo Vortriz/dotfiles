@@ -8,7 +8,7 @@
             }:
             {
                 imports = [
-                    inputs.dux-shell.homeModules.dank-material-shell
+                    inputs.dux-shell.homeModules.default
                 ];
 
                 programs.dank-material-shell = {
