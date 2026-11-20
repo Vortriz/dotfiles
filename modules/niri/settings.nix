@@ -93,7 +93,7 @@
 
                 prefer-no-csd = [ ];
 
-                screenshot-path = "${hostConfig.dirs.downloads}/captures/linux/%Y-%m-%d (%H-%M-%S).png";
+                screenshot-path = "${hostConfig.dirs.storage}/captures/linux/%Y-%m-%d (%H-%M-%S).png";
 
                 workspace = [
                     { _args = [ "Acad" ]; }
