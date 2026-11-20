@@ -25,7 +25,10 @@
                         ripgrep
                         # keep-sorted end
                     ]
-                    ++ [ inputs.tack.packages.${pkgs.stdenv.hostPlatform.system}.default ];
+                    ++ (map (i: inputs.${i}.packages.${pkgs.stdenv.hostPlatform.system}.default) [
+                        "tack"
+                        "npr"
+                    ]);
 
                 TACK_NIX_CONF_TOKENS = 1;
             };

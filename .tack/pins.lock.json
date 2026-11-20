@@ -9,6 +9,7 @@
     "nixos-hardware": "github:NixOS/nixos-hardware",
     "nixos-plymouth": "github:qboileau/nixos-load-plymouth",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
+    "npr": "github:manic-systems/npr",
     "shyfox": "github:Vortriz/ShyFox",
     "silentSDDM": "github:uiriansan/SilentSDDM",
     "stylix": "github:nix-community/stylix",
@@ -90,6 +91,14 @@
     "narHash": "sha256-x9sADJvoVG0L6RejZB+/BB4YiGZFBZrfTlhF4uBq1tQ=",
     "lastModified": 1794386569
   },
+  "npr": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "npr",
+    "rev": "63e952f7f3e8c9ee02c3077340d909681e285940",
+    "narHash": "sha256-GQMEmB71EUdS3JggFcxnpAqCLyov/DBjXzpRK8vMOoE=",
+    "lastModified": 1794951514
+  },
   "shyfox": {
     "type": "github",
     "owner": "Vortriz",
@@ -130,9 +139,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "c107b0fc252b0b33b01e6b7d6111aaaedc49613e",
-    "narHash": "sha256-bdNCaHUF3c8hgsYw6FCI+lGcZanZIDxt2Sefu5AsERY=",
-    "lastModified": 1794450976
+    "rev": "bad78453288bfb5d890af856fa2429979e2b944c",
+    "narHash": "sha256-Jn+PT5iYnKcttgR5Rc6oWLNxhFGzyBY3/P3sgvqcQDU=",
+    "lastModified": 1794909624
   },
   "treefmt-nix": {
     "type": "github",
