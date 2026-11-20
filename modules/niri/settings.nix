@@ -62,6 +62,7 @@
                 layout = {
                     struts.top = -8;
                     background-color = "#000000";
+                    fullscreen-backdrop-color = "transparent";
 
                     always-center-single-column = [ ];
                     default-column-width.proportion = 0.5;

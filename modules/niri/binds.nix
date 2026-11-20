@@ -95,6 +95,8 @@
                     _props.hotkey-overlay-title = "Select dynamic cast target";
                 };
 
+                "XF86TouchpadToggle".toggle-touchpad = [ ];
+
                 "Mod+Shift+O".power-off-monitors = [ ];
                 "Mod+Shift+E".quit = [ ];
             }
