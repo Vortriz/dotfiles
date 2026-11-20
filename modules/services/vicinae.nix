@@ -15,13 +15,10 @@
 
             home.packages = with pkgs; [ doi2bib3 ];
 
-            xdg.dataFile = lib.attrsets.genAttrs' [ "doi2bib3" "dl" ] (
-                name:
-                lib.attrsets.nameValuePair "vicinae/scripts/${name}.fish" {
-                    source = ../../scripts/${name}/script.fish;
-                    executable = true;
-                }
-            );
+            xdg.dataFile."vicinae/scripts/doi2bib3.fish" = {
+                source = ../../scripts/doi2bib3/script.fish;
+                executable = true;
+            };
 
             wayland.windowManager.niri.settings = {
                 binds = {
