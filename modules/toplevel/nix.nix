@@ -31,16 +31,7 @@
                         # Add myself to the trusted users
                         trusted-users = [ hostConfig.username ];
 
-                        # Provide system architecture to nix
-                        system-features = [
-                            "nixos-test"
-                            "benchmark"
-                            "big-parallel"
-                            "kvm"
-                        ];
-
                         warn-dirty = false;
-
                         use-xdg-base-directories = true;
                     };
                     channel.enable = false;
