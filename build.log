@@ -27501,3 +27501,23 @@ PATHS: 2591 -> 2587 (+26, -30)
 SIZE: 20.7 GiB -> 20.7 GiB (-25.6 KiB)
 
 NOTE: 1 hidden (--full to show)
+
+---
+
+21/11/26 12:51:45 PM IST
+<<< /nix/store/dj969zpb5al585vp1671gj94vw6qq2j9-nixos-system-sagittarius-26.11.20261111.d4f25a3
+>>> /nix/store/ahg1mg3wrxklvarp6yhph5cj887pgx6j-nixos-system-sagittarius-26.11.20261111.d4f25a3
+
+ADDED (6)
+[A.] bash-language-server         5.8.1, +7.87 MiB
+[A.] lemminx                      0.31.2, +8.38 MiB
+[A.] openjdk-headless-minimal-jre 21.0.13.0.2+1, +65.2 MiB
+[A.] shellcheck                   0.11.0-bin, +7.54 MiB
+[A.] vscode-langservers-extracted 1.143.17232, +20.1 MiB
+[A.] yaml-language-server         2.0.0, +14.8 MiB
+
+REMOVED (1)
+[R.] svelte-language-server       0.18.6, -56.7 MiB
+
+PATHS: 2587 -> 2592 (+41, -36)
+SIZE: 20.7 GiB -> 20.7 GiB (+67.2 MiB)
