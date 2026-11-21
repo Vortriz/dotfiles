@@ -1,6 +1,7 @@
 {
     unify.home =
         {
+            config,
             lib,
             pkgs,
             ...
@@ -79,6 +80,8 @@
                         tailwindcss-language-server.binary.arguments = [ "--stdio" ];
                         tombi.binary.arguments = [ "lsp" ];
                         ty.binary.arguments = [ "server" ];
+                        # xdg-ninja-ness
+                        lemminx.settings.xml.server.workDir = "${config.xdg.cacheHome}/lemminx";
                         # keep-sorted end
                     };
                 };
