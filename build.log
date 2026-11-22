@@ -27521,3 +27521,147 @@ REMOVED (1)
 
 PATHS: 2587 -> 2592 (+41, -36)
 SIZE: 20.7 GiB -> 20.7 GiB (+67.2 MiB)
+
+---
+
+23/11/26 12:26:00 AM IST
+<<< /nix/store/ahg1mg3wrxklvarp6yhph5cj887pgx6j-nixos-system-sagittarius-26.11.20261111.d4f25a3
+>>> /nix/store/smldp4h076w86f98w1mqamhzqik37bk6-nixos-system-sagittarius-26.11.20261121.2786a2a
+
+CHANGED (118)
+[U.] ZotLit                                2.2.3 -> 2.2.4
+[U.] acpi-call                             1.2.2-7.3.4 -> 1.2.2-7.3.5
+[U.] antigravity-cli                       1.5.3, 1.5.3-fish-completions -> 1.5.13, 1.5.13-fish-completions, +22.2 MiB
+[U.] apache-httpd                          2.4.69 -> 2.4.71
+[U.] appstream                             1.1.3 -> 1.2.3, +476 KiB
+[U.] appstream-qt                          1.1.3 -> 1.2.3, +722 KiB
+[U.] attica                                6.31.0 -> 6.32.0
+[U.] breeze-icons                          6.31.0 -> 6.32.0, +58.0 KiB
+[U.] crun                                  1.30.1 -> 1.31, +185 KiB
+[C.] electron                              45.2.3, 44.10.2 -> 45.3.4
+[C.] electron-unwrapped                    45.2.3, 44.10.2 -> 45.3.4, -362 MiB
+[U*] exfatprogs                            1.4.3 -> 1.4.4, +46.8 KiB
+[U.] fastfetch                             2.70.0, 2.70.0-fish-completions, 2.70.0-man -> 2.71.0, 2.71.0-fish-completions, 2.71.0-man
+[U.] fastfetch-unwrapped                   2.70.0, 2.70.0-man -> 2.71.0, 2.71.0-man, +48.3 KiB
+[U.] firefox                               160.0, 160.0-fish-completions -> 160.0.1, 160.0.1-fish-completions
+[U.] firefox-unwrapped                     160.0 -> 160.0.1, -133 KiB
+[U.] frameworkintegration                  6.31.0 -> 6.32.0
+[U.] freerdp                               3.33.0 -> 3.33.1, +74.3 KiB
+[U.] gh                                    2.103.3, 2.103.3-fish-completions -> 2.105.0, 2.105.0-fish-completions, +165 KiB
+[U.] glycin-loaders                        2.2.1 -> 2.2.3
+[U.] gnome-calculator                      51.0, 51.0-fish-completions -> 51.1, 51.1-fish-completions, +104 KiB
+[U.] gnome-settings-daemon                 51.0, 51.0-gsettings-schemas -> 51.1, 51.1-gsettings-schemas, +79.1 KiB
+[U.] gtksourceview                         5.21.0 -> 5.22.0, -16.4 KiB
+[U.] harper                                3.1.0 -> 3.3.0, +5.70 MiB
+[U.] hyprutils                             0.14.3 -> 0.14.4, +93.6 KiB
+[C.] index-x86_64-linux                    +12.1 MiB
+[U.] initrd-linux                          7.3.4 -> 7.3.5, +1.42 MiB
+[U.] jaq                                   3.1.2 -> 3.2.0, +39.2 KiB
+[U.] just-lsp                              0.11.0 -> 0.11.1, +8.97 KiB
+[U.] karchive                              6.31.0 -> 6.32.0, +38.7 KiB
+[U.] kauth                                 6.31.0 -> 6.32.0
+[U.] kbookmarks                            6.31.0 -> 6.32.0
+[U.] kcmutils                              6.31.0 -> 6.32.0, -72.3 KiB
+[U.] kcodecs                               6.31.0 -> 6.32.0
+[U.] kcolorscheme                          6.31.0 -> 6.32.0
+[U.] kcompletion                           6.31.0 -> 6.32.0
+[U.] kconfig                               6.31.0 -> 6.32.0
+[U.] kconfigwidgets                        6.31.0 -> 6.32.0, +16.2 KiB
+[U.] kcoreaddons                           6.31.0 -> 6.32.0, +63.0 KiB
+[U.] kcrash                                6.31.0 -> 6.32.0
+[U.] kdbusaddons                           6.31.0 -> 6.32.0
+[U.] kdeclarative                          6.31.0 -> 6.32.0
+[U.] kdoctools                             6.31.0 -> 6.32.0
+[U.] kfilemetadata                         6.31.0 -> 6.32.0, +32.4 KiB
+[U.] kglobalaccel                          6.31.0 -> 6.32.0
+[U.] kguiaddons                            6.31.0 -> 6.32.0
+[U.] ki18n                                 6.31.0 -> 6.32.0
+[U.] kiconthemes                           6.31.0 -> 6.32.0
+[U.] kimageformats                         6.31.0 -> 6.32.0, +58.5 KiB
+[U.] kio                                   6.31.0 -> 6.32.0, +392 KiB
+[U.] kirigami                              6.31.0 -> 6.32.0, +118 KiB
+[U.] kitemmodels                           6.31.0 -> 6.32.0
+[U.] kitemviews                            6.31.0 -> 6.32.0
+[U.] kitty                                 0.50.0, 0.50.0-fish-completions, 0.50.0-terminfo -> 0.51.0, 0.51.0-fish-completions, 0.51.0-terminfo, +456 KiB
+[U.] kjobwidgets                           6.31.0 -> 6.32.0
+[U.] knewstuff                             6.31.0 -> 6.32.0, +76.6 KiB
+[U.] knotifications                        6.31.0 -> 6.32.0
+[U.] kpackage                              6.31.0 -> 6.32.0
+[U.] kservice                              6.31.0 -> 6.32.0
+[U.] ktextwidgets                          6.31.0 -> 6.32.0
+[U.] kwallet                               6.31.0 -> 6.32.0, -343 KiB
+[U.] kwidgetsaddons                        6.31.0 -> 6.32.0, +40.2 KiB
+[U.] kwindowsystem                         6.31.0 -> 6.32.0
+[U.] kxmlgui                               6.31.0 -> 6.32.0, +23.5 KiB
+[U.] libglycin                             2.2.1 -> 2.2.3
+[U.] libglycin-gtk4                        2.2.1 -> 2.2.3
+[U.] libgsf                                1.14.58 -> 1.14.60
+[U.] libmediainfo                          26.05 -> 26.10, +167 KiB
+[U.] libnvme                               1.16.1 -> 1.16.2
+[U.] libreoffice                           26.8.0.3, 26.8.0.3-wrapped, 26.8.0.3-wrapped-fish-completions -> 26.8.3.1, 26.8.3.1-wrapped, 26.8.3.1-wrapped-fish-completions, +1.55 MiB
+[U.] linux                                 7.3.4, 7.3.4-modules ×2 -> 7.3.5, 7.3.5-modules ×2, +14.5 KiB
+[U.] llama-cpp                             0.9.0, 0.9.0-dev -> 1.0.0, 1.0.0-dev, +235 KiB
+[U.] mediainfo                             26.05 -> 26.10
+[U.] mesa                                  26.3.0 ×2 -> 26.3.1 ×2, -228 KiB
+[U.] nautilus                              51.0.1 -> 51.1
+[U.] nh                                    4.4.2, 4.4.2-fish-completions -> 4.5.0, 4.5.0-fish-completions, +14.2 MiB
+[U*] nix                                   <unchanged> -> 2.36.0 ×2, <unchanged>, +4.77 MiB
+[U.] nix-cmd                               <unchanged> -> 2.36.0, <unchanged>, +1.11 MiB
+[U.] nix-expr                              <unchanged> -> 2.36.0, <unchanged>, +3.50 MiB
+[U.] nix-fetchers                          <unchanged> -> 2.36.0, <unchanged>, +1.68 MiB
+[U.] nix-flake                             <unchanged> -> 2.36.0, <unchanged>, +1.04 MiB
+[U.] nix-main                              <unchanged> -> 2.36.0, <unchanged>, +439 KiB
+[U.] nix-nswrapper                         <unchanged> -> 2.36.0, <unchanged>, +184 KiB
+[U.] nix-store                             <unchanged> -> 2.36.0, <unchanged>, +7.14 MiB
+[U.] nix-util                              <unchanged> -> 2.36.0, <unchanged>, +2.77 MiB
+[U.] nixos-system-sagittarius              26.11.20261111.d4f25a3 -> 26.11.20261121.2786a2a
+[U.] nodejs                                26.13.0, <unchanged> -> 26.13.1, <unchanged>
+[U.] nodejs-slim                           26.13.0, 26.13.0-npm, <unchanged> -> 26.13.1, 26.13.1-npm, <unchanged>, +17.6 KiB
+[U.] obsidian                              1.15.0, 1.15.0-fish-completions -> 1.15.1, 1.15.1-fish-completions, +158 KiB
+[U.] oxygen-icons                          6.31.0 -> 6.32.0, +5.46 MiB
+[U.] pear-desktop                          3.12.0, 3.12.0-fish-completions -> 3.12.1, 3.12.1-fish-completions, -38.3 MiB
+[U.] poppler-glib                          26.10.0 ×2 -> 26.11.0 ×2, +8.80 KiB
+[U.] poppler-qt5                           26.10.0 -> 26.11.0
+[U.] poppler-qt6                           26.10.0 -> 26.11.0
+[U.] poppler-utils                         26.10.0 -> 26.11.0, +31.3 KiB
+[U.] python3.14-aiostream                  0.7.2 -> 0.8.1
+[U.] python3.14-cyclopts                   5.4.0 -> 5.4.2
+[U.] python3.14-unicodedata2               17.0.1 -> 18.0.0, +24.8 KiB
+[U.] qqc2-desktop-style                    6.31.0 -> 6.32.0
+[U.] qtwebengine                           6.140.0-rc -> 6.140.0, +1.38 MiB
+[U.] resvg                                 0.49.0 -> 0.50.0, +478 KiB
+[U.] runc                                  1.5.2 -> 1.5.3
+[U.] rust-analyzer                         2026-11-02 -> 2026-11-16
+[U.] rust-analyzer-unwrapped               2026-11-02 -> 2026-11-16, +120 KiB
+[U.] sioyek                                2.0.0-unstable-2026-10-31, 2.0.0-unstable-2026-10-31-fish-completions -> 2.0.0-unstable-2026-11-04, 2.0.0-unstable-2026-11-04-fish-completions
+[U.] solid                                 6.31.0 -> 6.32.0
+[U.] sonnet                                6.31.0 -> 6.32.0, +8.86 KiB
+[U.] syndication                           6.31.0 -> 6.32.0
+[U.] syntax-highlighting                   6.31.0 -> 6.32.0, -28.9 KiB
+[U.] telegram-desktop                      7.4.1, 7.4.1-fish-completions -> 7.4.4, 7.4.4-fish-completions, +669 KiB
+[U.] tombi                                 1.10.0 -> 1.11.3, +1.88 MiB
+[U.] vicinae                               0.29.2, 0.29.2-fish-completions -> 0.30.0, 0.30.0-fish-completions, +16.5 MiB
+[U.] vscode                                1.144.0, 1.144.0-fish-completions -> 1.147.0, 1.147.0-fish-completions, +64.6 MiB
+[U.] vscode-extension-charliermarsh-ruff   2026.92.0 -> 2026.94.0
+[U.] vscode-extension-elijah-potter-harper 3.1.0 -> 3.3.0
+[U.] zed-editor                            1.27.0 -> 1.29.3, +7.05 MiB
+[U.] zed-editor-wrapped                    1.27.0, 1.27.0-fish-completions -> 1.29.3, 1.29.3-fish-completions
+[U.] zotero                                10.0.6, 10.0.6-fish-completions -> 10.0.9, 10.0.9-fish-completions, +31.3 KiB
+
+ADDED (6)
+[A.] cfitsio                               4.7.0, +2.01 MiB
+[A.] cgif                                  0.5.4, +30.3 KiB
+[A.] libdicom                              1.3.0, +612 KiB
+[A.] matio                                 1.5.30, +658 KiB
+[A.] openslide                             4.0.1, +405 KiB
+[A.] vips                                  8.18.7, +4.03 MiB
+
+REMOVED (3)
+[R.] criu                                  4.1.1, -2.48 MiB
+[R.] libnet                                1.3, -168 KiB
+[R.] nh-unwrapped                          4.4.2, -10.3 MiB
+
+PATHS: 2592 -> 2604 (+408, -396)
+SIZE: 20.7 GiB -> 20.5 GiB (-217 MiB)
+
+NOTE: 5 hidden (--full to show)
