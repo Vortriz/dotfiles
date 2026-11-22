@@ -47,9 +47,10 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "82ce401aa350502897c3f2e85f384d61cd3b0b6d",
-    "narHash": "sha256-rkrJwLgLSHBnXfgoSKIDa+2LLGdTqynsV3GAxOTGhUU=",
-    "lastModified": 1794278858
+    "rev": "3b8140d21fa0a70b1b38c2ed29853dfe686234a6",
+    "narHash": "sha256-Tp4Kh4R7ID1f2mMCDlb2PiFQ/DZZsnXB2u2juWN+TT4=",
+    "lastModified": 1795366757,
+    "public": true
   },
   "niri": {
     "type": "git",
@@ -63,17 +64,19 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nix-index-database",
-    "rev": "af9249ca33bc2efaae5d071e4c67ddef19dcb681",
-    "narHash": "sha256-iGNtQnUZsi+v6/4NbtYr+dsmASa6GkzXtUcTpE8F3mE=",
-    "lastModified": 1794132860
+    "rev": "905f3e6f1e78165e79457c0bbe7ec4b885a5fce1",
+    "narHash": "sha256-p1dA8lUFQTLJfDI2gaTZQ+CcMKw3nxvyHNbwpVMy2rY=",
+    "lastModified": 1795345257,
+    "public": true
   },
   "nixos-hardware": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixos-hardware",
-    "rev": "eb3c90bd715f7a9a28719bb014f53d309ccb2fc8",
-    "narHash": "sha256-bUkc9dMpCFiJuuf5Efr7pnCDs5q18aA8zJah+MYZl9w=",
-    "lastModified": 1794597451
+    "rev": "33475966110df258f52d05ec4d4cd6394637cbb9",
+    "narHash": "sha256-glQAHvZGgBVjzGIWgIZYSf3X10gvtO2LPR4rtyP/Soc=",
+    "lastModified": 1795018746,
+    "public": true
   },
   "nixos-plymouth": {
     "type": "github",
@@ -87,17 +90,19 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "d4f25a3e562008648d45bcf2d70bcc7422cad84e",
-    "narHash": "sha256-x9sADJvoVG0L6RejZB+/BB4YiGZFBZrfTlhF4uBq1tQ=",
-    "lastModified": 1794386569
+    "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+    "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+    "lastModified": 1795234589,
+    "public": true
   },
   "npr": {
     "type": "github",
     "owner": "manic-systems",
     "repo": "npr",
-    "rev": "63e952f7f3e8c9ee02c3077340d909681e285940",
-    "narHash": "sha256-GQMEmB71EUdS3JggFcxnpAqCLyov/DBjXzpRK8vMOoE=",
-    "lastModified": 1794951514
+    "rev": "fb7897a9056cd80c62da972e9b60318fe4362158",
+    "narHash": "sha256-nCjorsU81DaHrHNhlXI44rkz3ho/9XOFeRoqEVmLGAY=",
+    "lastModified": 1795195873,
+    "public": true
   },
   "shyfox": {
     "type": "github",
@@ -123,9 +128,10 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "stylix",
-    "rev": "3e27b6c499e507df6e3bb8eca3614f5c95e28140",
-    "narHash": "sha256-2pkE97wOXAYIn2/Nhs9y+iR0qVT+g/3UtukXdkywxXc=",
-    "lastModified": 1792920263
+    "rev": "44aafe27b8b3427201dd53c6a464c196b6a956dd",
+    "narHash": "sha256-u9VYWK6f9T8ZuMliRvX4LUuvJ/k5+6M5y35cZgsyJ8A=",
+    "lastModified": 1795038909,
+    "public": true
   },
   "systems": {
     "type": "github",
@@ -139,17 +145,19 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "bad78453288bfb5d890af856fa2429979e2b944c",
-    "narHash": "sha256-Jn+PT5iYnKcttgR5Rc6oWLNxhFGzyBY3/P3sgvqcQDU=",
-    "lastModified": 1794909624
+    "rev": "1424edc27b6e6f6d4f216410e0a2cc1419d96cb7",
+    "narHash": "sha256-z7m16oDAtHsgbBX6gadOpa6pGPXNEahjwyzPC0pbLvM=",
+    "lastModified": 1795064133,
+    "public": true
   },
   "treefmt-nix": {
     "type": "github",
     "owner": "numtide",
     "repo": "treefmt-nix",
-    "rev": "0d6d739a833ba9a9c93034862e4a7b061a062a1c",
-    "narHash": "sha256-C3alQ2MEt0zVrUSho5NUDo3jmhbff72++bfwoqT9Omo=",
-    "lastModified": 1791885023
+    "rev": "a0a97e31a897a3537eea5c49df4f8adaa83b3b37",
+    "narHash": "sha256-J8IYl3oEdctyvBgWr+/L01MY5Xm0TU4WXwZDccN5jjk=",
+    "lastModified": 1795173499,
+    "public": true
   },
   "unify": {
     "type": "git",
@@ -163,8 +171,9 @@
     "type": "github",
     "owner": "Vortriz",
     "repo": "vpkgs",
-    "rev": "4be997684413fb2518b9218a715fc4b6e14b80ab",
-    "narHash": "sha256-2KRiwNFAT/droK6EGMhMNe70d9w2gUlLk4nJVdXzWsU=",
-    "lastModified": 1794631305
+    "rev": "46f94c60c4f10e9cbd6c49f34d61c6f66b0caafe",
+    "narHash": "sha256-R+/FmiNBF8uHpXlFnhpcuGKoH3YbkruEVlB8J2sbV+8=",
+    "lastModified": 1795322773,
+    "public": true
   }
 }
