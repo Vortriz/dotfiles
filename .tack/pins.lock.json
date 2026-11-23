@@ -9,7 +9,6 @@
     "nixos-hardware": "github:NixOS/nixos-hardware",
     "nixos-plymouth": "github:qboileau/nixos-load-plymouth",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
-    "npr": "github:manic-systems/npr",
     "shyfox": "github:Vortriz/ShyFox",
     "silentSDDM": "github:uiriansan/SilentSDDM",
     "stylix": "github:nix-community/stylix",
@@ -93,15 +92,6 @@
     "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
     "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
     "lastModified": 1795234589,
-    "public": true
-  },
-  "npr": {
-    "type": "github",
-    "owner": "manic-systems",
-    "repo": "npr",
-    "rev": "fb7897a9056cd80c62da972e9b60318fe4362158",
-    "narHash": "sha256-nCjorsU81DaHrHNhlXI44rkz3ho/9XOFeRoqEVmLGAY=",
-    "lastModified": 1795195873,
     "public": true
   },
   "shyfox": {

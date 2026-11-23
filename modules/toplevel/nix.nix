@@ -31,6 +31,9 @@
                         # Add myself to the trusted users
                         trusted-users = [ hostConfig.username ];
 
+                        extra-substituters = [ "https://vortriz.cachix.org" ];
+                        extra-trusted-public-keys = [ "vortriz.cachix.org-1:j+5MefZe7ymiJVrFW7kgX0maoW/QwxN3EQnDrmd1v2I=" ];
+
                         warn-dirty = false;
                         use-xdg-base-directories = true;
                     };
