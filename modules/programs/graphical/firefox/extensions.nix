@@ -17,6 +17,7 @@
                 (extension "sci-hub-addon" "{6031c27b-5ae2-4449-a7fd-ac7feabb4ef3}")
                 (extension "sponsorblock" "sponsorBlocker@ajay.app")
                 (extension "tabliss" "extension@tabliss.io")
+                (extension "tampermonkey" "firefox@tampermonkey.net")
                 (extensionPriv "sidebery" "{3c078156-979c-498b-8990-85f7987dd929}")
                 (extensionPriv "ublock-origin" "uBlock0@raymondhill.net")
                 (extensionPriv "userchrome-toggle-extended" "userchrome-toggle-extended@n2ezr.ru")
