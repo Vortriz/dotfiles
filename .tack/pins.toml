@@ -97,6 +97,7 @@ url = "github:numtide/treefmt-nix"
 
 [inputs.vpkgs]
 url = "github:Vortriz/vpkgs"
+group = "cached"
 # url = "path:/mnt/HOUSE/dev/others/vpkgs"
 
 
