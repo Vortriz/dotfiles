@@ -3,6 +3,7 @@
         {
             config,
             pkgs,
+            system,
             ...
         }:
         {
@@ -25,7 +26,7 @@
                         ripgrep
                         # keep-sorted end
                     ]
-                    ++ (map (i: inputs.${i}.packages.${pkgs.stdenv.hostPlatform.system}.default) [
+                    ++ (map (i: inputs.${i}.packages.${system}.default) [
                         "tack"
                     ]);
 
