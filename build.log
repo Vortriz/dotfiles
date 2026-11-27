@@ -27665,3 +27665,15 @@ PATHS: 2592 -> 2604 (+408, -396)
 SIZE: 20.7 GiB -> 20.5 GiB (-217 MiB)
 
 NOTE: 5 hidden (--full to show)
+
+---
+
+27/11/26 03:40:38 PM IST
+<<< /nix/store/smldp4h076w86f98w1mqamhzqik37bk6-nixos-system-sagittarius-26.11.20261121.2786a2a
+>>> /nix/store/wn3a08z97k2xyw8x5g0him7sy8n38fms-nixos-system-sagittarius-26.11.20261121.2786a2a
+
+CHANGED (1)
+[U.] ZotMoov 1.2.34 -> 1.2.35
+
+PATHS: 2604 -> 2604 (+24, -24)
+SIZE: 20.5 GiB -> 20.5 GiB (+1.95 KiB)
