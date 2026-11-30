@@ -34,9 +34,6 @@ require("starship"):setup({
     config_file = "~/.config/starship.toml",
 })
 
--- gvfs
-require("gvfs"):setup()
-
 -- yafg
 require("yafg"):setup({
   editor = "fresh",       -- Editor command (default: "hx")
