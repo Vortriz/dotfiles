@@ -13,7 +13,6 @@
     "silentSDDM": "github:uiriansan/SilentSDDM",
     "stylix": "github:nix-community/stylix",
     "systems": "github:nix-systems/x86_64-linux",
-    "tack": "github:manic-systems/tack",
     "treefmt-nix": "github:numtide/treefmt-nix",
     "unify": "git+https://codeberg.org/quasigod/unify",
     "vpkgs": "github:Vortriz/vpkgs"
@@ -132,15 +131,6 @@
     "narHash": "sha256-Gtqg8b/v49BFDpDetjclCYXm8mAnTrUzR0JnE2nv5aw=",
     "lastModified": 1680978846
   },
-  "tack": {
-    "type": "github",
-    "owner": "manic-systems",
-    "repo": "tack",
-    "rev": "056d382c19034d8f17035036da280d33b684319a",
-    "narHash": "sha256-/vlKLlNee7ZIw95mWvyNkEI7vtgykACFGlujcIGhn6o=",
-    "lastModified": 1795937355,
-    "public": true
-  },
   "treefmt-nix": {
     "type": "github",
     "owner": "numtide",
@@ -162,9 +152,9 @@
     "type": "github",
     "owner": "Vortriz",
     "repo": "vpkgs",
-    "rev": "c759bb46e5d4232174a2dc480667f1bcbf189147",
-    "narHash": "sha256-2L3QQBWxS3zXtgXHVJz6TzN6IswD5KkvOqZKZUHlil4=",
-    "lastModified": 1796038565,
+    "rev": "7c4df5438eb3db50f3cc4ff019e83c44d9e2c780",
+    "narHash": "sha256-BN18w+LV0YMM9miKl8ngf7kIWaE8RYGy3YAs9BkYPtY=",
+    "lastModified": 1796055428,
     "public": true
   }
 }

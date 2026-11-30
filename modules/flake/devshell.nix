@@ -26,8 +26,8 @@
                         ripgrep
                         # keep-sorted end
                     ]
-                    ++ (map (i: inputs.${i}.packages.${system}.default) [
-                        "tack"
+                    ++ (with inputs.vpkgs.legacyPackages.${system}.vpkgsUnstable; [
+                        tack
                     ]);
 
                 TACK_NIX_CONF_TOKENS = 1;

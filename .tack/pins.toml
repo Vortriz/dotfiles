@@ -1,6 +1,5 @@
 [shorturls]
 gh = "github:{path}"
-ms = "github:manic-systems/{path}"
 
 # all_follow maps input names at every depth to the top-level pin they follow
 # opt out per-input with exclude_follow, scope with flake: or tack:
@@ -64,10 +63,6 @@ url = "gh:uiriansan/SilentSDDM"
 
 [inputs.stylix]
 url = "gh:nix-community/stylix"
-
-[inputs.tack]
-url = "ms:tack"
-group = "cached"
 
 [inputs.treefmt-nix]
 url = "gh:numtide/treefmt-nix"
