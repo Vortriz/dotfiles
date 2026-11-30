@@ -27825,3 +27825,79 @@ PATHS: 2604 -> 2562 (+2535, -2577)
 SIZE: 20.5 GiB -> 20.4 GiB (-133 MiB)
 
 NOTE: 65 hidden (--full to show)
+
+---
+
+01/12/26 01:22:05 AM IST
+<<< /nix/store/0ibhzp6m53j4dsfhfwnpi8clh9v8q8k6-nixos-system-sagittarius-27.05.20261129.e713fda
+>>> /nix/store/f498y3gh45mxzqyq2a08v71zndzhir4i-nixos-system-sagittarius-27.05.20261129.e713fda
+
+CHANGED (6)
+[D+] cava                                         1.0.0-fish-completions, <unchanged> -> <unchanged>
+[D.] glib                                         2.90.1-fish-completions, <unchanged> -> <unchanged>
+[D+] matugen                                      4.2.0-fish-completions, <unchanged> -> <unchanged>
+[D*] networkmanager                               1.58.1-fish-completions, <unchanged> -> <unchanged>, -8.70 KiB
+[D+] quickshell                                   0.3.2-fish-completions, <unchanged> -> <unchanged>
+[U.] xwayland-satellite                           <unchanged> -> 0.8.3-unstable-2026-11-05-fish-completions, <unchanged>
+
+ADDED (7)
+[A+] accountsservice                              26.27.3, +793 KiB
+[A+] dux-shell                                    2.1.2, +83.0 MiB
+[A.] etc-xdg-xdg-desktop-portal-niri-portals.conf <none>
+[A.] niri-config.kdl                              <none>, +9.21 KiB
+[A.] unit-accounts-daemon.service                 <none>
+[A.] unit-dms.service                             <none>
+[A.] vencord                                      1.15.17, +8.13 MiB
+
+REMOVED (46)
+[R.] apache-httpd                                 2.4.71, -6.17 MiB
+[R.] apr                                          1.7.6, -322 KiB
+[R.] apr-util                                     1.6.5, -295 KiB
+[R.] config.kdl                                   <none>, -9.24 KiB
+[R.] dms-shell                                    2.1.2+date=2026-11-08_43255a4, 2.1.2+date=2026-11-08_43255a4-fish-completions, -83.2 MiB
+[R.] dms.service                                  <none>
+[R.] exempi                                       2.6.6, -6.90 MiB
+[R.] gexiv2                                       0.16.2, -304 KiB
+[R.] gnome-autoar                                 0.5.2, -131 KiB
+[R.] gnome-user-share                             48.3, -1.59 MiB
+[R.] khal                                         0.14.1, 0.14.1-fish-completions, 0.14.1-man, -1.69 MiB
+[R.] libcloudproviders                            0.4.1, -148 KiB
+[R.] libglycin                                    2.2.3, -5.69 MiB
+[R.] libglycin-gtk4                               2.2.3, -354 KiB
+[R.] libgsf                                       1.14.60, -1.05 MiB
+[R.] libgxps                                      0.3.2, -392 KiB
+[R.] libosinfo                                    1.12.0, -765 KiB
+[R.] libportal-gtk4                               0.9.1, -274 KiB
+[R.] libzip                                       1.11.4, -273 KiB
+[R.] localsearch                                  3.12.0, -3.48 MiB
+[R.] mod_dnssd                                    0.6, -27.1 KiB
+[R.] nautilus                                     51.1, -14.3 MiB
+[R.] osinfo-db                                    20260812, -4.78 MiB
+[R.] python3.14-aiodns                            4.0.4, -128 KiB
+[R.] python3.14-aiohappyeyeballs                  2.7.1, -95.6 KiB
+[R.] python3.14-aiohttp                           3.14.5, -4.95 MiB
+[R.] python3.14-aiosignal                         1.4.0, -27.2 KiB
+[R.] python3.14-aiostream                         0.8.2, -480 KiB
+[R.] python3.14-click-log                         0.4.0, -24.1 KiB
+[R.] python3.14-configobj                         5.0.9, -408 KiB
+[R.] python3.14-freezegun                         1.5.5, -213 KiB
+[R.] python3.14-frozenlist                        1.8.0, -192 KiB
+[R.] python3.14-icalendar                         7.3.0, -5.56 MiB
+[R.] python3.14-multidict                         6.7.1, -379 KiB
+[R.] python3.14-pkginfo                           1.13.3, -402 KiB
+[R.] python3.14-propcache                         0.5.2, -174 KiB
+[R.] python3.14-pycares                           5.0.1, -628 KiB
+[R.] python3.14-pytz                              2026.5, -2.61 MiB
+[R.] python3.14-pyxdg                             0.28, -631 KiB
+[R.] python3.14-requests-toolbelt                 1.0.0, -476 KiB
+[R.] python3.14-tenacity                          9.2.0, -403 KiB
+[R.] python3.14-tzdata                            2026.6, -714 KiB
+[R.] python3.14-tzlocal                           5.4.5, -168 KiB
+[R.] python3.14-vdirsyncer                        0.21.0, -756 KiB
+[R.] python3.14-yarl                              1.25.1, -601 KiB
+[R.] totem-pl-parser                              3.26.7, -504 KiB
+
+PATHS: 2562 -> 2516 (+51, -97)
+SIZE: 20.4 GiB -> 20.3 GiB (-60.7 MiB)
+
+NOTE: 4 hidden (--full to show)
