@@ -1,6 +1,9 @@
 {
     unify.home =
-        { pkgs, ... }:
+        {
+            pkgs,
+            ...
+        }:
         let
             ks = pkgs.fetchFromGitHub {
                 owner = "trygveaa";

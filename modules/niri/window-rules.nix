@@ -1,6 +1,9 @@
 {
     unify.home =
-        { config, ... }:
+        {
+            config,
+            ...
+        }:
         let
             inherit (config.lib.stylix) colors;
         in

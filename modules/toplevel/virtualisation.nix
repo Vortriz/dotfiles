@@ -16,10 +16,15 @@
                 };
             };
         };
-        home = { pkgs, ... }: {
-            home.packages = [ pkgs.boxbuddy ];
+        home =
+            {
+                pkgs,
+                ...
+            }:
+            {
+                home.packages = [ pkgs.boxbuddy ];
 
-            programs.distrobox.enable = true;
-        };
+                programs.distrobox.enable = true;
+            };
     };
 }

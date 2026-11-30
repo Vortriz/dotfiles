@@ -1,4 +1,7 @@
-{ pkgs, ... }:
+{
+    pkgs,
+    ...
+}:
 pkgs.writers.writePython3Bin "close-all" {
     flakeIgnore = [
         "F401"

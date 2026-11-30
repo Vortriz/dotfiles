@@ -1,4 +1,8 @@
-{ inputs, ... }: {
+{
+    inputs,
+    ...
+}:
+{
     unify = {
         nixos = {
             nixpkgs.config.permittedInsecurePackages = [

@@ -1,4 +1,7 @@
-{ pkgs, ... }:
+{
+    pkgs,
+    ...
+}:
 pkgs.writers.writePython3Bin "cycle-rr" {
     libraries = [ pkgs.python3Packages.desktop-notifier ];
 

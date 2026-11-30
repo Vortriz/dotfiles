@@ -1,4 +1,7 @@
-{ pkgs, ... }:
+{
+    pkgs,
+    ...
+}:
 pkgs.writers.writePython3Bin "toggle-warp" {
     libraries = with pkgs.python3Packages; [
         desktop-notifier

@@ -1,4 +1,8 @@
-{ inputs, ... }: {
+{
+    inputs,
+    ...
+}:
+{
     unify.home =
         let
             inherit (inputs) shyfox;

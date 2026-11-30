@@ -1,18 +1,23 @@
 {
     unify = {
-        nixos = { lib, ... }: {
-            environment = {
-                pathsToLink = [
-                    "/share/xdg-desktop-portal"
-                    "/share/applications"
-                ];
+        nixos =
+            {
+                lib,
+                ...
+            }:
+            {
+                environment = {
+                    pathsToLink = [
+                        "/share/xdg-desktop-portal"
+                        "/share/applications"
+                    ];
 
-                # xdg-ninja-ness
-                sessionVariables.XCURSOR_PATH = lib.mkForce [
-                    "$HOME/.local/share/icons"
-                ];
+                    # xdg-ninja-ness
+                    sessionVariables.XCURSOR_PATH = lib.mkForce [
+                        "$HOME/.local/share/icons"
+                    ];
+                };
             };
-        };
 
         home =
             {

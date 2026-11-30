@@ -14,8 +14,13 @@
             ];
         };
 
-        home = { pkgs, ... }: {
-            home.packages = [ pkgs.obsidian ];
-        };
+        home =
+            {
+                pkgs,
+                ...
+            }:
+            {
+                home.packages = [ pkgs.obsidian ];
+            };
     };
 }

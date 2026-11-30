@@ -1,6 +1,9 @@
 {
     unify.home =
-        { lib', ... }:
+        {
+            lib',
+            ...
+        }:
         let
             inherit (lib') extension extensionPriv;
         in

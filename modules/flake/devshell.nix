@@ -1,4 +1,8 @@
-{ inputs, ... }: {
+{
+    inputs,
+    ...
+}:
+{
     perSystem =
         {
             config,

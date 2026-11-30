@@ -16,7 +16,10 @@
             };
 
         home =
-            { hostConfig, ... }:
+            {
+                hostConfig,
+                ...
+            }:
             {
                 programs.home-manager.enable = true;
                 manual.manpages.enable = false;
