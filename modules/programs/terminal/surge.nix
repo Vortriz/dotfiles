@@ -25,8 +25,8 @@
                 (lib'.extension "surge" "surge@surge-downloader.com")
             ];
 
-            wayland.windowManager.niri.settings.spawn-sh-at-startup = [
-                [ "${lib.getExe pkgs.surge-downloader} server" ]
+            wayland.windowManager.niri.settings._children = [
+                { spawn-sh-at-startup = "${lib.getExe pkgs.surge-downloader} server"; }
             ];
         };
 }

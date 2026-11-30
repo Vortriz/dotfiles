@@ -1,14 +1,31 @@
 {
     unify.home =
         {
-            hostConfig,
-            lib,
-            pkgs,
+            config,
             ...
         }:
         {
             wayland.windowManager.niri.settings = {
                 # keep-sorted start block=yes newline_separated=yes
+                _children = [
+                    { workspace._args = [ "Acad" ]; }
+                    { workspace._args = [ "Browse" ]; }
+                    { workspace._args = [ "Code" ]; }
+                    {
+                        output = {
+                            _args = [ "eDP-1" ];
+                            mode = "2880x1800@60.001";
+                            scale = 1.5;
+                        };
+                    }
+                    {
+                        layer-rule = {
+                            match._props.namespace = "quickshell:notification";
+                            block-out-from = "screencast";
+                        };
+                    }
+                ];
+
                 animations = {
                     window-open = {
                         duration-ms = 250;
@@ -52,13 +69,6 @@
                     };
                 };
 
-                layer-rule = [
-                    {
-                        match._props.namespace = "quickshell:notification";
-                        block-out-from = "screencast";
-                    }
-                ];
-
                 layout = {
                     struts.top = -8;
                     background-color = "#000000";
@@ -81,27 +91,11 @@
                     };
                 };
 
-                output = [
-                    {
-                        _args = [ "eDP-1" ];
-                        mode = "2880x1800@60.001";
-                        scale = 1.5;
-                    }
-                ];
-
                 overview.zoom = 0.4;
 
                 prefer-no-csd = [ ];
 
-                screenshot-path = "${hostConfig.dirs.storage}/captures/linux/%Y-%m-%d (%H-%M-%S).png";
-
-                workspace = [
-                    { _args = [ "Acad" ]; }
-                    { _args = [ "Browse" ]; }
-                    { _args = [ "Code" ]; }
-                ];
-
-                xwayland-satellite.path = lib.getExe pkgs.xwayland-satellite-unstable;
+                screenshot-path = "${config.xdg.userDirs.pictures}/captures/linux/%Y-%m-%d (%H-%M-%S).png";
                 # keep-sorted end
             };
         };

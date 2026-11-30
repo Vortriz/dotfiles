@@ -32,13 +32,15 @@
                     };
                 };
 
-                layer-rule = [
+                _children = [
                     {
-                        match._props.namespace = "vicinae";
+                        layer-rule = {
+                            match._props.namespace = "vicinae";
 
-                        background-effect = {
-                            blur = true;
-                            xray = false;
+                            background-effect = {
+                                blur = true;
+                                xray = false;
+                            };
                         };
                     }
                 ];

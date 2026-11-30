@@ -39,10 +39,6 @@ url = "gh:nix-community/home-manager"
 [inputs.git-hooks]
 url = "gh:cachix/git-hooks.nix"
 
-[inputs.niri]
-url = "git+https://codeberg.org/bananad3v/niri-nix"
-group = "cached"
-
 [inputs.nix-index-database]
 url = "gh:nix-community/nix-index-database"
 

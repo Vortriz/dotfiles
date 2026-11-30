@@ -3,7 +3,6 @@
     "flake-parts": "github:hercules-ci/flake-parts",
     "git-hooks": "github:cachix/git-hooks.nix",
     "home-manager": "github:nix-community/home-manager",
-    "niri": "git+https://codeberg.org/bananad3v/niri-nix",
     "nix-index-database": "github:nix-community/nix-index-database",
     "nixos-hardware": "github:NixOS/nixos-hardware",
     "nixos-plymouth": "github:qboileau/nixos-load-plymouth",
@@ -41,14 +40,6 @@
     "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
     "lastModified": 1795827905,
     "public": true
-  },
-  "niri": {
-    "type": "git",
-    "url": "https://codeberg.org/bananad3v/niri-nix",
-    "ref": "HEAD",
-    "rev": "2bf797ee5a2fa16b5699b9dc582350654d342b72",
-    "narHash": "sha256-tp8aArbo2blNkTbKw27/fWFO2gLtgRqJT+2lXyXAkxw=",
-    "lastModified": 1794096592
   },
   "nix-index-database": {
     "type": "github",
@@ -143,9 +134,9 @@
     "type": "github",
     "owner": "Vortriz",
     "repo": "vpkgs",
-    "rev": "7c4df5438eb3db50f3cc4ff019e83c44d9e2c780",
-    "narHash": "sha256-BN18w+LV0YMM9miKl8ngf7kIWaE8RYGy3YAs9BkYPtY=",
-    "lastModified": 1796055428,
+    "rev": "38877d7a51a0928613f4608941ce2c4834cc9de9",
+    "narHash": "sha256-egllCLkwHdpbVxGlCh0zMXU7O3mMsSTfyEwlxXnUjnw=",
+    "lastModified": 1796059338,
     "public": true
   }
 }

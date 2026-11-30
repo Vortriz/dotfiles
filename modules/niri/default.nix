@@ -1,25 +1,29 @@
-{ inputs, ... }: {
+{
     unify = {
         nixos = { pkgs, ... }: {
-            imports = [ inputs.niri.nixosModules.default ];
-            nixpkgs.overlays = [ inputs.niri.overlays.niri-nix ];
-
+            # this is required for nixos config
+            # only using home-manager options won't do
             programs.niri = {
                 enable = true;
-                package = pkgs.niri-unstable;
+                package = pkgs.vpkgsUnstable.niri;
+                useNautilus = false;
             };
         };
 
         home = { pkgs, ... }: {
-            imports = [ inputs.niri.homeModules.default ];
-
             wayland.windowManager.niri = {
                 enable = true;
-                package = pkgs.niri-unstable;
+                package = pkgs.vpkgsUnstable.niri;
+                portalPackage = null;
+                xwaylandSatellitePackage = pkgs.vpkgsUnstable.xwayland-satellite;
             };
 
             xdg.portal = {
                 enable = true;
+
+                # this is pretty much the same as what `configPackages` niri module
+                # does # but we have to manually define this because we also need to
+                # configure termfilechooser
                 config.niri = {
                     default = [
                         "gnome"

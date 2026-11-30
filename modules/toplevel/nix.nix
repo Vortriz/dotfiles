@@ -11,6 +11,7 @@
                     config.allowUnfree = true;
                     overlays = [
                         inputs.vpkgs.overlays.default
+                        inputs.vpkgs.overlays.vpkgsUnstable
                     ];
                 };
 

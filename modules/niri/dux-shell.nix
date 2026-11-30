@@ -21,9 +21,19 @@
                         );
                     in
                     {
-                        include = [
-                            { _args = [ "dms/wpblur.kdl" ]; }
-                            { _args = [ "dms/layout.kdl" ]; }
+                        _children = [
+                            {
+                                include = {
+                                    _props.optional = true;
+                                    _args = [ "dms/wpblur.kdl" ];
+                                };
+                            }
+                            {
+                                include = {
+                                    _props.optional = true;
+                                    _args = [ "dms/layout.kdl" ];
+                                };
+                            }
                         ];
 
                         binds = {
