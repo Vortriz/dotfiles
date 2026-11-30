@@ -1,5 +1,9 @@
-{ inputs, ... }: {
+{
     unify = {
+        nixos = {
+            programs.dux-shell.enable = true;
+        };
+
         home =
             {
                 lib,
@@ -7,15 +11,6 @@
                 ...
             }:
             {
-                imports = [
-                    inputs.dux-shell.homeModules.default
-                ];
-
-                programs.dank-material-shell = {
-                    enable = true;
-                    systemd.enable = true;
-                };
-
                 wayland.windowManager.niri.settings =
                     let
                         bindsAllowWhenLocked = lib.mapAttrs (

@@ -1,6 +1,5 @@
 {
   "$declared": {
-    "dux-shell": "github:duxlabs-dev/dux-shell/stable",
     "flake-parts": "github:hercules-ci/flake-parts",
     "git-hooks": "github:cachix/git-hooks.nix",
     "home-manager": "github:nix-community/home-manager",
@@ -16,14 +15,6 @@
     "treefmt-nix": "github:numtide/treefmt-nix",
     "unify": "git+https://codeberg.org/quasigod/unify",
     "vpkgs": "github:Vortriz/vpkgs"
-  },
-  "dux-shell": {
-    "type": "github",
-    "owner": "duxlabs-dev",
-    "repo": "dux-shell",
-    "rev": "43255a46ea01e9d0de1fe8ce9897c0d71566b2a8",
-    "narHash": "sha256-D8Ps69xp345EKBDqgznn5kDeb2UEOtNX5+wChMKGBDo=",
-    "lastModified": 1794152448
   },
   "flake-parts": {
     "type": "github",

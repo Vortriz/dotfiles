@@ -36,11 +36,6 @@ url = "git+https://codeberg.org/quasigod/unify"
 [inputs.home-manager]
 url = "gh:nix-community/home-manager"
 
-
-# Others
-[inputs.dux-shell]
-url = "gh:duxlabs-dev/dux-shell/stable"
-
 [inputs.git-hooks]
 url = "gh:cachix/git-hooks.nix"
 
@@ -70,6 +65,7 @@ url = "gh:numtide/treefmt-nix"
 [inputs.vpkgs]
 url = "gh:Vortriz/vpkgs"
 group = "cached"
+keep_inputs = [ "tack" ]
 # url = "path:/mnt/HOUSE/dev/others/vpkgs"
 
 
