@@ -137,7 +137,7 @@
                         # mount
                         {
                             on = "M";
-                            run = "plugin lsblk-mount";
+                            run = "plugin mount";
                             desc = "Open the drive mount manager";
                         }
 
