@@ -110,20 +110,14 @@
 
                         # custom-shell
                         {
-                            on = [
-                                "'"
-                                ";"
-                            ];
-                            run = "plugin custom-shell -- fish --interactive";
-                            desc = "custom-shell as default, interactive";
+                            on = ";";
+                            run = "plugin custom-shell -- fish";
+                            desc = "custom-shell as default";
                         }
                         {
-                            on = [
-                                "'"
-                                ":"
-                            ];
-                            run = "plugin custom-shell -- fish --interactive --block";
-                            desc = "custom-shell as default, interactive, block";
+                            on = ":";
+                            run = "plugin custom-shell -- fish --block";
+                            desc = "custom-shell as default, block";
                         }
 
                         # first-non-directory
