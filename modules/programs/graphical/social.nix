@@ -17,9 +17,12 @@
                     minimizeToTray = false;
                     tray = false;
                 };
-                vencord.settings = {
-                    autoUpdate = false;
-                    autoUpdateNotification = false;
+                vencord = {
+                    useSystem = true;
+                    settings = {
+                        autoUpdate = false;
+                        autoUpdateNotification = false;
+                    };
                 };
             };
         };
