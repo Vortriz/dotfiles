@@ -2,9 +2,9 @@
     unify = {
         nixos = {
             nixpkgs.overlays = [
-                (_: prev: {
-                    obsidian = prev.obsidian.overrideAttrs (old: {
-                        nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [ prev.makeWrapper ];
+                (_self: super: {
+                    obsidian = super.obsidian.overrideAttrs (old: {
+                        nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [ super.makeWrapper ];
                         postFixup = (old.postFixup or "") + ''
                             wrapProgram $out/bin/obsidian \
                               --add-flags "--password-store=gnome-libsecret"
