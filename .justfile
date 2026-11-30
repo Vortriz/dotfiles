@@ -37,6 +37,7 @@ system := `echo $system`
 [group('SYSTEM')]
 @get-updates:
     echo -e "Updating inputs...\n"
+    tack init --resolver
     tack update
 
 [group('SYSTEM')]
@@ -66,7 +67,7 @@ alias pf := prefetch
         flake = builtins.getFlake (toString ./.); \
         pkgs = import inputs.nixpkgs { system = \"{{ system }}\"; }; \
     in \
-        {inherit flake pkgs;} // builtins // inputs.nixpkgs.lib // \
+        {inherit inputs flake pkgs;} // builtins // inputs.nixpkgs.lib // \
         flake.nixosConfigurations.sagittarius // flake.nixosConfigurations.sagittarius.config.home-manager.users"
 
 [group('TOOLS')]
