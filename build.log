@@ -27677,3 +27677,151 @@ CHANGED (1)
 
 PATHS: 2604 -> 2604 (+24, -24)
 SIZE: 20.5 GiB -> 20.5 GiB (+1.95 KiB)
+
+---
+
+30/11/26 07:01:15 PM IST
+<<< /nix/store/wn3a08z97k2xyw8x5g0him7sy8n38fms-nixos-system-sagittarius-26.11.20261121.2786a2a
+>>> /nix/store/0ibhzp6m53j4dsfhfwnpi8clh9v8q8k6-nixos-system-sagittarius-27.05.20261129.e713fda
+
+CHANGED (123)
+[U.] 7zz                                 26.04, 26.04-lib -> 26.06, 26.06-lib, -28.0 KiB
+[U.] ZotMoov                             1.2.35 -> 1.2.36
+[U.] acpi-call                           1.2.2-7.3.5 -> 1.2.2-7.3.6
+[U.] aspell                              0.60.8.2 -> 0.60.8.3, +73.0 KiB
+[U.] at-spi2-core                        2.62.0, 2.62.0-dev -> 2.62.1, 2.62.1-dev
+[U.] aws-lc                              5.12.0 -> 5.14.0, +8.30 KiB
+[U.] bat                                 0.26.1 -> 0.27.0, +2.09 MiB
+[U*] bind                                9.20.30-host, 9.20.30-lib -> 9.20.31-host, 9.20.31-lib
+[U.] cracklib                            2.10.3 -> 2.10.4, +122 KiB
+[U*] cups                                2.4.19, 2.4.19-dev, 2.4.19-lib -> 2.4.20, 2.4.20-dev, 2.4.20-lib
+[U.] dash                                0.5.13.5 -> 0.5.13.6
+[U*] dbus                                1.16.2, 1.16.2-dev, 1.16.2-lib ×2, <unchanged> -> 1.16.4, 1.16.4-dev, 1.16.4-lib ×2, <unchanged>
+[U.] dhcpcd                              10.3.2 ×2 -> 10.5.2, -494 KiB
+[U.] electron                            45.3.4 -> 45.4.1
+[U.] electron-unwrapped                  45.3.4 -> 45.4.1, +44.0 KiB
+[U*] exfatprogs                          1.4.4 -> 1.4.5, +13.7 KiB
+[U.] expat                               2.9.0 ×2, 2.9.0-dev -> 2.10.0 ×2, 2.10.0-dev, +16.7 KiB
+[U.] firefox                             160.0.1, 160.0.1-fish-completions -> 161.0, 161.0-fish-completions
+[U.] firefox-unwrapped                   160.0.1 -> 161.0, +122 KiB
+[U.] gflags                              2.3.0 -> 2.3.1
+[U.] gh                                  2.105.0, 2.105.0-fish-completions -> 2.106.0, 2.106.0-fish-completions, +189 KiB
+[U.] git                                 2.56.0, 2.56.0-doc, 2.56.0-fish-completions -> 2.56.1, 2.56.1-doc, 2.56.1-fish-completions, +14.2 KiB
+[U.] gjs                                 1.90.0 -> 1.90.1
+[U.] glib                                2.90.0 ×2, 2.90.0-bin, 2.90.0-dev, 2.90.0-fish-completions -> 2.90.1 ×2, 2.90.1-bin, 2.90.1-dev, 2.90.1-fish-completions, +694 KiB
+[U.] gpgme                               2.2.0 -> 2.3.1
+[U.] gst-libav                           1.28.8 -> 1.28.9
+[U.] gst-plugins-bad                     1.28.8, 1.28.8-dev -> 1.28.9, 1.28.9-dev, +19.4 KiB
+[U.] gst-plugins-base                    1.28.8 ×2, 1.28.8-dev -> 1.28.9 ×2, 1.28.9-dev, +9.09 KiB
+[U.] gst-plugins-good                    1.28.8 ×2, 1.28.8-dev -> 1.28.9 ×2, 1.28.9-dev, +9.11 KiB
+[U.] gst-plugins-ugly                    1.28.8 -> 1.28.9
+[U.] gstreamer                           1.28.8 ×2, 1.28.8-bin, 1.28.8-dev -> 1.28.9 ×2, 1.28.9-bin, 1.28.9-dev
+[U.] gtk4                                4.24.0 -> 4.24.1
+[U.] hwdata                              0.412 ×2 -> 0.413 ×2, +133 KiB
+[U.] imagemagick                         7.1.2-35, 7.1.2-35-fish-completions -> 7.1.2-36, 7.1.2-36-fish-completions, +12.5 KiB
+[U.] initrd-linux                        7.3.5 -> 7.3.6, -19.5 KiB
+[U*] iproute2                            7.2.0 -> 7.3.0, +16.9 KiB
+[U.] just-lsp                            0.11.1 -> 0.11.2
+[U.] kitty                               0.51.0, 0.51.0-fish-completions, 0.51.0-terminfo -> 0.51.1, 0.51.1-fish-completions, 0.51.1-terminfo, +177 KiB
+[U.] krb5                                1.22.2-lib ×2 -> 1.22.3-lib ×2
+[U.] lerc                                4.2.0 ×2, 4.2.0-dev -> 4.3.0 ×2, 4.3.0-dev
+[U.] libaec                              1.1.7 -> 1.1.8
+[U.] libcamera                           0.7.2 ×2 -> 0.8.0 ×2, +823 KiB
+[U.] libcbor                             0.14.0 -> 0.14.1
+[U.] libcdio                             2.3.0-lib -> 2.4.0-lib
+[U.] libevdev                            1.13.6 -> 1.14.0
+[U.] libjpeg-turbo                       3.2.0 ×2, 3.2.0-bin, 3.2.0-dev -> 3.2.1 ×2, 3.2.1-bin, 3.2.1-dev, +12.2 KiB
+[U.] libjxl                              0.12.0 -> 0.13.0, +100 KiB
+[U.] libkrun                             1.19.7 -> 1.19.8, +20.1 KiB
+[U.] libopenmpt                          0.8.9 ×2 -> 0.8.10 ×2
+[U.] libpq                               18.6 -> 18.7
+[U*] libressl                            4.3.2, 4.3.2_fish-completions, 4.3.2-nc -> 4.4.1, 4.4.1_fish-completions, 4.4.1-nc, -290 KiB
+[U.] librsvg                             2.63.0 -> 2.63.4, +113 KiB
+[U.] libsodium                           1.0.22-unstable-2026-10-15 -> 1.0.22-unstable-2026-11-07
+[U.] libsoup                             3.8.0 -> 3.8.1
+[U.] libtatsu                            1.0.5 -> 1.1.1
+[U.] libtorrent-rasterbar                2.1.2 -> 2.1.3, +154 KiB
+[U.] linux                               7.3.5, 7.3.5-modules ×2 -> 7.3.6, 7.3.6-modules ×2, +57.2 KiB
+[U.] linux-firmware                      20261019-zstd -> 20261124-zstd, +14.5 MiB
+[U.] llama-cpp                           1.0.0, 1.0.0-dev -> 1.1.0, 1.1.0-dev, -1.21 MiB
+[U.] llhttp                              9.4.3 -> 9.4.4
+[U.] lmdb                                0.9.36 -> 0.9.37
+[U.] magic-wormhole                      0.24.0-fish-completions -> 0.25.0-fish-completions
+[U.] minizip                             1.3.2 -> 1.4
+[C*] modemmanager                        1.24.2 ×2, <unchanged> -> 1.24.2, <unchanged>, -13.7 MiB
+[C*] networkmanager                      1.58.1 ×2, <unchanged> -> 1.58.1, <unchanged>, -22.3 MiB
+[U.] nghttp3                             1.18.0 ×2 -> 1.19.0 ×2
+[U.] ngtcp2                              1.23.0 ×2 -> 1.26.0 ×2
+[U.] nh                                  4.5.0, 4.5.0-fish-completions -> 4.5.2, 4.5.2-fish-completions, +53.4 KiB
+[U*] nixos-firewall-tool                 26.11 -> 27.05
+[U*] nixos-option                        26.11, 26.11_fish-completions -> 27.05, 27.05_fish-completions
+[U*] nixos-rebuild-ng                    26.11, 26.11_fish-completions -> 27.05, 27.05_fish-completions
+[U.] nixos-system-sagittarius            26.11.20261121.2786a2a -> 27.05.20261129.e713fda
+[U.] nodejs                              24.22.2, <unchanged> -> 24.22.3, <unchanged>
+[U.] nodejs-slim                         24.22.2, 24.22.2-corepack, 24.22.2-npm, <unchanged> -> 24.22.3, 24.22.3-corepack, 24.22.3-npm, <unchanged>, +16.9 KiB
+[U.] nss                                 3.125, <unchanged> -> 3.125.1, <unchanged>
+[U.] openjdk-headless-minimal-jre        21.0.13.0.2+1 -> 21.0.13.1+2
+[U.] openjdk-minimal-jre                 21.0.13.0.2+1 -> 21.0.13.1+2
+[U*] openssh                             10.6p1 -> 10.6p2
+[U.] pandoc-cli                          3.7.0.2, 3.7.0.2-fish-completions -> 3.11, 3.11-fish-completions, +2.92 MiB
+[U.] pcsclite                            2.5.2-lib -> 2.5.3-lib
+[U.] perl5.42.3-libnet                   3.15 -> 3.16
+[U*] polkit                              127 ×2, 127-bin, 127_fish-completions -> 128, 128-bin, 128_fish-completions, -598 KiB
+[U.] ppp                                 2.5.2 ×2 -> 2.5.5, -920 KiB
+[U.] psqlodbc                            18.00.0005 -> 18.00.0006
+[U.] publicsuffix-list                   0-unstable-2026-09-02 ×2 -> 0-unstable-2026-10-22 ×2, +9.31 KiB
+[U.] python3.14-aiostream                0.8.1 -> 0.8.2, +22.9 KiB
+[U.] python3.14-click                    8.4.2 -> 8.5.1, +70.5 KiB
+[U.] python3.14-cyclopts                 5.4.2 -> 5.5.3, +19.5 KiB
+[U.] python3.14-griffelib                2.3.0 -> 2.3.2
+[U.] python3.14-icalendar                7.2.2 -> 7.3.0, +437 KiB
+[U.] python3.14-joserfc                  1.7.4 -> 1.7.7, +12.0 KiB
+[U.] python3.14-magic-wormhole           0.24.0 -> 0.25.0, +31.0 KiB
+[U.] python3.14-markdown                 3.11.0 -> 3.11.3, +62.4 KiB
+[U.] python3.14-pikepdf                  10.16.0 -> 10.18.0, +450 KiB
+[U.] python3.14-pyasn1                   0.6.4 -> 0.6.5
+[U.] python3.14-pycparser                3.00 -> 3.12, +188 KiB
+[U.] python3.14-pygobject                3.58.0, 3.58.0-dev -> 3.58.1, 3.58.1-dev
+[U.] python3.14-python-multipart         0.0.32 -> 0.0.34, +15.5 KiB
+[U.] python3.14-typing-inspection        0.4.4 -> 0.4.5
+[U.] python3.14-tzdata                   2026.5 -> 2026.6
+[U.] python3.14-uncalled-for             0.6.1 -> 0.6.2, +13.6 KiB
+[U.] qbittorrent                         5.3.0, 5.3.0-fish-completions -> 5.3.1, 5.3.1-fish-completions, +231 KiB
+[U.] ripgrep                             15.2.0 -> 16.0.0, +26.4 KiB
+[U*] rsync                               3.5.0, 3.5.0_fish-completions -> 3.5.2, 3.5.2_fish-completions, +29.4 KiB
+[U.] runc                                1.5.3 -> 1.6.0, -3.22 MiB
+[U.] rust-analyzer                       2026-11-16 -> 2026-11-23
+[U.] rust-analyzer-unwrapped             2026-11-16 -> 2026-11-23, +20.8 KiB
+[U.] sdl3                                3.4.18-lib ×2 -> 3.4.20-lib ×2
+[U.] simdjson                            5.0.5 -> 5.1.1, +135 KiB
+[U.] srt                                 1.5.6 ×2 -> 1.5.7 ×2, +141 KiB
+[C*] systemd                             262 ×2, 262-dev, <unchanged> -> 262.2, <unchanged>, -49.0 MiB
+[U.] systemd-minimal                     262 ×2 -> 262.2 ×2, +79.5 KiB
+[U.] systemd-minimal-libs                262 ×2, 262-dev -> 262.2 ×2, 262.2-dev, +16.6 KiB
+[U.] tpm2-tss                            4.2.1 -> 4.2.2
+[U.] vicinae                             0.30.0, 0.30.0-fish-completions -> 0.30.1, 0.30.1-fish-completions, +1.72 MiB
+[U.] vscode                              1.147.0, 1.147.0-fish-completions -> 1.148.0, 1.148.0-fish-completions, -2.64 MiB
+[U.] vscode-extension-charliermarsh-ruff 2026.94.0 -> 2026.98.0, +17.8 KiB
+[U.] webkitgtk                           2.54.2+abi=4.1 -> 2.54.3+abi=4.1, -4.24 MiB
+[U.] x265                                4.2 ×2 -> 4.3 ×2, +194 KiB
+[U.] xxhash                              0.8.3 -> 0.8.4, +12.6 KiB
+[U.] zed-editor                          1.29.3 -> 1.30.2, -764 KiB
+[U.] zed-editor-wrapped                  1.29.3, 1.29.3-fish-completions -> 1.30.2, 1.30.2-fish-completions
+[U.] zlib                                1.3.2 ×2, 1.3.2-dev, 1.3.2-static -> 1.4 ×2, 1.4-dev, 1.4-static
+
+ADDED (1)
+[A.] mount.yazi                          0-unstable-2026-11-09, +16.4 KiB
+
+REMOVED (7)
+[R.] gnome-online-accounts               3.58.1, -2.52 MiB
+[R-] gvfs                                1.62.0 ×2, -15.0 MiB
+[R.] gvfs.yazi                           0-unstable-2026-09-08, -111 KiB
+[R.] libmsgraph                          0.3.5, -157 KiB
+[R.] libmtp                              1.1.23, -724 KiB
+[R.] libnfs                              6.0.2, -853 KiB
+[R.] librest                             0.10.2, -211 KiB
+
+PATHS: 2604 -> 2562 (+2535, -2577)
+SIZE: 20.5 GiB -> 20.4 GiB (-133 MiB)
+
+NOTE: 65 hidden (--full to show)
