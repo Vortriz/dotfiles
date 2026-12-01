@@ -61,7 +61,6 @@ url = "gh:numtide/treefmt-nix"
 [inputs.vpkgs]
 url = "gh:Vortriz/vpkgs"
 group = "cached"
-keep_inputs = [ "tack" ]
 # url = "path:/mnt/HOUSE/dev/others/vpkgs"
 
 

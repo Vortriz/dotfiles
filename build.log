@@ -27901,3 +27901,23 @@ PATHS: 2562 -> 2516 (+51, -97)
 SIZE: 20.4 GiB -> 20.3 GiB (-60.7 MiB)
 
 NOTE: 4 hidden (--full to show)
+
+---
+
+01/12/26 08:04:50 PM IST
+<<< /nix/store/f498y3gh45mxzqyq2a08v71zndzhir4i-nixos-system-sagittarius-27.05.20261129.e713fda
+>>> /nix/store/4gg5xfa6zh96cc2fj58acb6ndirmnhr2-nixos-system-sagittarius-27.05.20261129.e713fda
+
+CHANGED (3)
+[U.] doi2bib3                            1.8.1, 1.8.1-fish-completions -> 1.8.1-unstable-2026-11-10, 1.8.1-unstable-2026-11-10-fish-completions
+[U*] niri                                26.04-unstable-2026-11-07, 26.04-unstable-2026-11-07-fish-completions -> 26.04-unstable-2026-11-28, 26.04-unstable-2026-11-28-fish-completions, +472 KiB
+[U.] xwayland-satellite                  0.8.3-unstable-2026-11-05, 0.8.3-unstable-2026-11-05-fish-completions -> 0.8.3-unstable-2026-11-16, 0.8.3-unstable-2026-11-16-fish-completions, 0.8.3-unstable-2026-11-16-man
+
+ADDED (1)
+[A.] org-freedesktop-filemanager1-common 0-unstable-2026-11-09, +39.0 KiB
+
+REMOVED (1)
+[R.] org.freedesktop.FileManager1.common 2026-11-09, -39.0 KiB
+
+PATHS: 2516 -> 2517 (+47, -46)
+SIZE: 20.3 GiB -> 20.3 GiB (+474 KiB)
