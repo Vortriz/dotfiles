@@ -38,13 +38,9 @@
 
                         extra-substituters = [
                             "https://vortriz.cachix.org?priority=41"
-                            "https://cache.manic.systems?priority=42"
-                            "https://niri-nix.cachix.org?priority=43"
                         ];
                         extra-trusted-public-keys = [
                             "vortriz.cachix.org-1:j+5MefZe7ymiJVrFW7kgX0maoW/QwxN3EQnDrmd1v2I="
-                            "cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s="
-                            "niri-nix.cachix.org-1:SvFtqpDcf7Sm1SMJdby1/+Y+6f3Yt3/3PMcSTKPJNJ0="
                         ];
 
                         warn-dirty = false;

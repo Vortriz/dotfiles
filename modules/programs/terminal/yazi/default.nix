@@ -8,7 +8,7 @@
         }:
         let
             xdpt = pkgs.xdg-desktop-portal-termfilechooser;
-            offc = pkgs.org-freedesktop-FileManager1-common;
+            offc = pkgs.vpkgsUnstable.org-freedesktop-filemanager1-common;
         in
         {
             programs.yazi = {

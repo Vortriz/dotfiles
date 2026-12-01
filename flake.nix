@@ -37,12 +37,10 @@
 
     nixConfig = {
         extra-substituters = [
-            "https://niri-nix.cachix.org"
-            "https://cache.manic.systems"
+            "https://vortriz.cachix.org?priority=41"
         ];
         extra-trusted-public-keys = [
-            "niri-nix.cachix.org-1:SvFtqpDcf7Sm1SMJdby1/+Y+6f3Yt3/3PMcSTKPJNJ0="
-            "cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s="
+            "vortriz.cachix.org-1:j+5MefZe7ymiJVrFW7kgX0maoW/QwxN3EQnDrmd1v2I="
         ];
     };
 }
