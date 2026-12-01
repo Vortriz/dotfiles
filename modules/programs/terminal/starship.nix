@@ -1,16 +1,10 @@
 {
-    unify.home =
-        {
-            pkgs,
-            ...
-        }:
-        {
+    unify = {
+        home = {
             programs.starship = {
                 enable = true;
-
-                settings = fromTOML (
-                    builtins.readFile "${pkgs.starship}/share/starship/presets/nerd-font-symbols.toml"
-                );
+                presets = [ "nerd-font-symbols" ];
             };
         };
+    };
 }

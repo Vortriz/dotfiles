@@ -22,21 +22,6 @@
                 profiles.default = {
                     enableUpdateCheck = false;
                     enableExtensionUpdateCheck = false;
-
-                    userSettings =
-                        pkgs.substitute {
-                            src = ./settings.json;
-                            substitutions = [
-                                "--subst-var-by"
-                                "font-name"
-                                config.stylix.fonts.monospace.name
-                                "--subst-var-by"
-                                "shell"
-                                "fish"
-                            ];
-                        }
-                        |> builtins.readFile
-                        |> builtins.fromJSON;
                 };
             };
 

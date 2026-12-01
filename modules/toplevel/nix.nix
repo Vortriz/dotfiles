@@ -45,6 +45,7 @@
 
                         warn-dirty = false;
                         use-xdg-base-directories = true;
+                        allow-import-from-derivation = false;
                     };
                     channel.enable = false;
 
