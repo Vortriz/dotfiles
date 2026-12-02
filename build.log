@@ -27921,3 +27921,55 @@ REMOVED (1)
 
 PATHS: 2516 -> 2517 (+47, -46)
 SIZE: 20.3 GiB -> 20.3 GiB (+474 KiB)
+
+---
+
+03/12/26 12:18:08 AM IST
+<<< /nix/store/4gg5xfa6zh96cc2fj58acb6ndirmnhr2-nixos-system-sagittarius-27.05.20261129.e713fda
+>>> /nix/store/xi5bl0z1bszmb017ndizzgafm1g61la9-nixos-system-sagittarius-27.05.20261201.c555305
+
+CHANGED (21)
+[U.] acpi-call                                            1.2.2-7.3.6 -> 1.2.2-7.3.7
+[U.] antigravity-cli                                      1.5.13, 1.5.13-fish-completions -> 1.5.21, 1.5.21-fish-completions, +11.2 MiB
+[U.] electron                                             <unchanged> -> 43.8.12, <unchanged>
+[U.] electron-unwrapped                                   <unchanged> -> 43.8.12, <unchanged>, +356 MiB
+[U.] flatpak                                              1.18.4 -> 1.18.6
+[U.] initrd-linux                                         7.3.6 -> 7.3.7, +1.03 MiB
+[U.] linux                                                7.3.6, 7.3.6-modules ×2 -> 7.3.7, 7.3.7-modules ×2, +122 KiB
+[U.] nixos-system-sagittarius                             27.05.20261129.e713fda -> 27.05.20261201.c555305
+[U.] nodejs                                               26.13.1, <unchanged> -> 26.14.0, <unchanged>
+[U.] nodejs-slim                                          26.13.1, 26.13.1-npm, <unchanged> -> 26.14.0, 26.14.0-npm, <unchanged>, -41.3 KiB
+[U.] nsncd                                                1.5.3 -> 1.6.0
+[U*] podman                                               6.1.4 -> 6.2.1, +2.63 MiB
+[U*] podman-docker-compat                                 6.1.4 -> 6.2.1
+[U.] python3.14-bidict                                    0.23.1 -> 0.24.1, +26.4 KiB
+[U.] python3.14-desktop-notifier                          6.2.0 -> 6.3.0, +10.1 KiB
+[C.] source                                               +17.1 MiB
+[U.] surge-downloader                                     0.12.4, 0.12.4-fish-completions -> 0.13.0, 0.13.0-fish-completions, +340 KiB
+[U.] ty                                                   0.0.99 -> 0.0.110, +1.80 MiB
+[U.] vips                                                 8.18.7 -> 8.18.8
+[U.] vscode-extension-James-Yu-latex-workshop             10.20.0 -> 10.20.1, +13.9 KiB
+[U.] vscode-extension-shd101wyy-markdown-preview-enhanced 0.8.40 -> 0.8.41, -73.1 KiB
+
+ADDED (11)
+[A.] hm-zotero-extensions                                 <none>
+[A.] perl5.42.3-DBD-SQLite                                1.74, +427 KiB
+[A.] perl5.42.3-DBI                                       1.656, +2.04 MiB
+[A.] perl5.42.3-String-ShellQuote                         1.04, +16.1 KiB
+[A.] piccolo                                              0.3.4, +11.3 MiB
+[A.] programs.sqlite                                      <none>, +16.7 MiB
+[A.] python3.14-immutabledict                             4.3.1, +45.0 KiB
+[A.] starship.toml                                        <none>
+[A.] vicinae-settings                                     <none>
+[A.] wl-clip-persist                                      0.5.0, 0.5.0-fish-completions, +3.47 MiB
+[A.] wl-clip-persist.service                              <none>
+
+REMOVED (3)
+[R.] podman-tmpfiles-nixos                                <none>
+[R.] runc                                                 1.6.0, -7.72 MiB
+[R.] starship-config                                      <none>
+
+PATHS: 2517 -> 2530 (+187, -174)
+SIZE: 20.3 GiB -> 20.8 GiB (+420 MiB)
+
+NOTE: 6 hidden (--full to show)
