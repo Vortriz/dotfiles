@@ -1,11 +1,17 @@
 {
-    unify.nixos = {
-        services = {
-            asusd.enable = true;
+    unify = {
+        nixos = {
+            services = {
+                asusd.enable = true;
 
-            printing.enable = true;
+                printing.enable = true;
 
-            speechd.enable = false;
+                speechd.enable = false;
+            };
+        };
+
+        home = {
+            services.wl-clip-persist.enable = true;
         };
     };
 }
