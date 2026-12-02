@@ -1,6 +1,7 @@
 {
     unify.home =
         {
+            lib,
             pkgs,
             ...
         }:
@@ -10,6 +11,11 @@
                 ffmpeg-full
             ];
 
-            xdg.mimeApps.defaultApplicationPackages = [ pkgs.haruna ];
+            xdg.mimeApps = {
+                defaultApplicationPackages = [ pkgs.haruna ];
+                defaultApplications = lib.attrsets.genAttrs [
+                    "video/matroska"
+                ] (_: "org.kde.haruna.desktop");
+            };
         };
 }
