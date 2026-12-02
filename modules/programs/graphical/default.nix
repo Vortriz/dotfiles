@@ -17,6 +17,7 @@
                 pear-desktop
                 qbittorrent
                 syncplay
+                telegram-desktop
                 warp
                 # keep-sorted end
             ];
