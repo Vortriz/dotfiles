@@ -60,7 +60,6 @@
                         # xdg-ninja-ness
                         # keep-sorted start
                         ANDROID_HOME = "${dataHome}/android";
-                        CARGO_HOME = "${dataHome}/cargo";
                         COPILOT_HOME = "${configHome}/copilot";
                         DOTNET_CLI_HOME = "${dataHome}/dotnet";
                         GNUPGHOME = "${dataHome}/gnupg";
@@ -73,7 +72,6 @@
                         NPM_CONFIG_TMP = "$XDG_RUNTIME_DIR/npm";
                         NPM_CONFIG_USERCONFIG = "${configHome}/npm/config";
                         PYTHON_HISTORY = "${stateHome}/python_history";
-                        RUSTUP_HOME = "${dataHome}/rustup";
                         # keep-sorted end
                     };
                 };
