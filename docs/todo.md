@@ -10,4 +10,3 @@
     - maybe preservation? https://github.com/nix-community/preservation
 - [ ] check if zotero has migrated to xdg spec when v11 releases
 - [ ] nixify dux
-- [ ] nixify vicinae

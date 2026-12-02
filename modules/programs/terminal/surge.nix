@@ -3,7 +3,7 @@
         {
             lib,
             lib',
-            hostConfig,
+            config,
             pkgs,
             ...
         }:
@@ -12,7 +12,7 @@
 
             xdg.configFile."surge/settings.json".text = lib.toJSON {
                 general = {
-                    default_download_dir = hostConfig.dirs.downloads;
+                    default_download_dir = config.xdg.userDirs.download;
                     skip_update_check = true;
                     clipboard_monitor = false;
                     theme = 2; # dark theme

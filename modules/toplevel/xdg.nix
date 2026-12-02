@@ -27,7 +27,7 @@
                 ...
             }:
             let
-                inherit (hostConfig.dirs) downloads storage;
+                inherit (hostConfig.dirs) storage;
                 inherit (config.xdg)
                     dataHome
                     configHome
@@ -45,7 +45,7 @@
                         enable = true;
                         setSessionVariables = true;
 
-                        download = downloads;
+                        download = "${storage}/downloads";
                         projects = "${storage}/dev";
                     }
                     // (lib.attrsets.genAttrs [ "pictures" "videos" "music" "documents" ] (type: "${storage}/${type}"));

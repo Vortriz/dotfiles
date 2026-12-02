@@ -16,7 +16,7 @@
             home.packages = with pkgs; [ doi2bib3 ];
 
             xdg.dataFile."vicinae/scripts/doi2bib3.fish" = {
-                source = ../../scripts/doi2bib3/script.fish;
+                source = ../../../scripts/doi2bib3/script.fish;
                 executable = true;
             };
 

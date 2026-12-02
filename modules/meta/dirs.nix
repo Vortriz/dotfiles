@@ -12,10 +12,6 @@ in
                 type = types.str;
                 default = "/mnt/HOUSE";
             };
-            downloads = mkOption {
-                type = types.str;
-                default = "/mnt/HOUSE/downloads";
-            };
         };
     };
 }
