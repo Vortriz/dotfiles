@@ -71,6 +71,7 @@
                             { match._props.app-id = "it.catboy.ripdrag"; }
                             { match._props.app-id = "zenity"; }
                             { match._props.title = "System Monitor"; }
+                            { match._props.app-id = "art.fatdawlf.Piccolo"; }
                         ];
                     };
                 }

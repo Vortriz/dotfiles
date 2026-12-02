@@ -6,7 +6,7 @@
     "nix-index-database": "github:nix-community/nix-index-database",
     "nixos-hardware": "github:NixOS/nixos-hardware",
     "nixos-plymouth": "github:qboileau/nixos-load-plymouth",
-    "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
+    "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
     "shyfox": "github:Vortriz/ShyFox",
     "silentSDDM": "github:uiriansan/SilentSDDM",
     "stylix": "github:nix-community/stylix",
@@ -68,13 +68,11 @@
     "lastModified": 1788006886
   },
   "nixpkgs": {
-    "type": "github",
-    "owner": "NixOS",
-    "repo": "nixpkgs",
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1132319.e713fda5ec9f/nixexprs.tar.zst?lastModified=1795911899&rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
     "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-    "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
-    "lastModified": 1795911899,
-    "public": true
+    "narHash": "sha256-SBSMjrMszjivAkz/ppocNu6AF7GIxCeLJvV/V5C1fTg=",
+    "lastModified": 1795911899
   },
   "shyfox": {
     "type": "github",
@@ -134,9 +132,9 @@
     "type": "github",
     "owner": "Vortriz",
     "repo": "vpkgs",
-    "rev": "55d66f8799b673a2ab93f9b03b429bbc19b40637",
-    "narHash": "sha256-WeLB0Y6Rw3wzOq0yUdi8fgwmT96XR651a/gBIAAziEA=",
-    "lastModified": 1796157586,
+    "rev": "dbcc3fb580a1b2ec3fcf590d6264e3d207095209",
+    "narHash": "sha256-ZHoXrZ2nRgRcXPlzSx0oPOrfGKkkfAOpCpwcFh3iBuA=",
+    "lastModified": 1796207920,
     "public": true
   }
 }

@@ -64,7 +64,7 @@
                                                 ":"
                                                 "${lib.makeBinPath [
                                                     pkgs.jaq
-                                                    pkgs.zenity
+                                                    pkgs.piccolo
                                                     pkgs.wl-clipboard
                                                 ]}"
                                             ];
@@ -72,7 +72,7 @@
                                         ''
                                             set -l color $(dms color pick --json | jaq -r .hex)
                                             wl-copy $color
-                                            zenity --color-selection --title 'Color picker' --color $color
+                                            piccolo --hex $color
                                         ''
                                 );
                                 _props.hotkey-overlay-title = "Open color picker";
