@@ -26,14 +26,10 @@
                 settings.default = [ "kitty.desktop" ];
             };
 
-            xdg.mimeApps.defaultApplications =
-                let
-                    terminal = "kitty.desktop";
-                in
-                lib.attrsets.genAttrs [
-                    "x-scheme-handler/terminal"
-                    "inode/directory"
-                ] (_: terminal);
+            xdg.mimeApps.defaultApplications = lib.attrsets.genAttrs [
+                "x-scheme-handler/terminal"
+                "inode/directory"
+            ] (_: "kitty.desktop");
 
             stylix.targets.kitty.enable = true;
 
