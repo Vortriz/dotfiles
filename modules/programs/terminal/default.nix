@@ -9,8 +9,6 @@
                 # keep-sorted start
                 android-tools
                 antigravity-cli
-                brightnessctl
-                fzf
                 just
                 libnotify
                 magic-wormhole
