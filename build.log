@@ -27973,3 +27973,28 @@ PATHS: 2517 -> 2530 (+187, -174)
 SIZE: 20.3 GiB -> 20.8 GiB (+420 MiB)
 
 NOTE: 6 hidden (--full to show)
+
+---
+
+04/12/26 04:53:28 PM IST
+<<< /nix/store/xi5bl0z1bszmb017ndizzgafm1g61la9-nixos-system-sagittarius-27.05.20261201.c555305
+>>> /nix/store/szfnqnm1572lzal0iwynqcb8rn0flcyc-nixos-system-sagittarius-27.05.20261201.c555305
+
+CHANGED (5)
+[U.] ZotMoov            1.2.36 -> 1.2.37
+[U.] bat                <unchanged> -> 0.27.0-fish-completions, <unchanged>
+[U-] fresh              <unchanged> -> 0.5.4-fish-completions, <unchanged>
+[U*] niri               26.04-unstable-2026-11-28, 26.04-unstable-2026-11-28-fish-completions -> 26.04-unstable-2026-12-04, 26.04-unstable-2026-12-04-fish-completions, +188 KiB
+[U.] xwayland-satellite 0.8.3-unstable-2026-11-16, 0.8.3-unstable-2026-11-16-fish-completions, 0.8.3-unstable-2026-11-16-man -> 0.8.3-unstable-2026-12-02, 0.8.3-unstable-2026-12-02-fish-completions, 0.8.3-unstable-2026-12-02-man, +66.8 KiB
+
+ADDED (4)
+[A.] batman             2024.08.24-unstable-2025-02-22, 2024.08.24-unstable-2025-02-22-fish-completions, +15.6 KiB
+[A.] batwatch           2024.08.24-unstable-2025-02-22, 2024.08.24-unstable-2025-02-22-fish-completions, +22.6 KiB
+[A.] entr               5.9, +39.4 KiB
+[A.] hm_batconfig       <none>
+
+REMOVED (1)
+[R.] brightnessctl      0.5.1, 0.5.1-fish-completions, -34.4 KiB
+
+PATHS: 2530 -> 2536 (+56, -50)
+SIZE: 20.8 GiB -> 20.8 GiB (+304 KiB)
