@@ -52,5 +52,10 @@
                 Install.WantedBy = [ "default.target" ];
                 Service.ExecStart = "${offc}/libexec/file_manager_dbus";
             };
+
+            programs.firefox.profiles.default.settings = {
+                "widget.use-xdg-desktop-portal.file-picker" = 1;
+                "widget.use-xdg-desktop-portal.open-uri" = 2;
+            };
         };
 }

@@ -1,5 +1,6 @@
 [shorturls]
 gh = "github:{path}"
+local = "git+file:///mnt/HOUSE/dev/{path}"
 
 # all_follow maps input names at every depth to the top-level pin they follow
 # opt out per-input with exclude_follow, scope with flake: or tack:
@@ -61,10 +62,11 @@ url = "gh:numtide/treefmt-nix"
 [inputs.vpkgs]
 url = "gh:Vortriz/vpkgs"
 group = "cached"
-# url = "path:/mnt/HOUSE/dev/others/vpkgs"
+# url = "local:others/vpkgs"
 
 
 # Non-flake
 [inputs.shyfox]
 url = "gh:Vortriz/ShyFox"
 type = "fetch"
+# url = "local:others/ShyFox?ref=nova-fixes"

@@ -85,7 +85,8 @@
     "archive": {
       "hash": "sha256-cYiyM3Lxx7rlZ0ALFIGNty3WAtLRUGNYTZOq/bMc1Mg=",
       "outHash": "sha256-ecDeBjfj+G7FGlRyTaIRjOwteN7Qc2eebMV4eCIWbwc="
-    }
+    },
+    "public": true
   },
   "silentSDDM": {
     "type": "github",
