@@ -37,9 +37,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "295f61acff826eaff102259e13a929d6d35bea12",
-    "narHash": "sha256-Z+u6dgTfVBXKv9xWGMzQif/OOcCyhJhVuqHYYIzYuA0=",
-    "lastModified": 1796206379,
+    "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
+    "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
+    "lastModified": 1796309565,
     "public": true
   },
   "nix-index-database": {
@@ -99,9 +99,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "stylix",
-    "rev": "3482216365d1a373c31b5d500a8671ff78f66a10",
-    "narHash": "sha256-Mv2wmGmur+kkEF3WdSfqrwrraAbRTnYjMPKVoWHpLd8=",
-    "lastModified": 1795894783,
+    "rev": "2cb86ec704362b44bac4e3659af05f0b7c875217",
+    "narHash": "sha256-EL5vU9eD5SHjqjgd7XnTiAUGw2YQWBXVftq3Q709tFw=",
+    "lastModified": 1796333424,
     "public": true
   },
   "systems": {
@@ -116,9 +116,9 @@
     "type": "github",
     "owner": "numtide",
     "repo": "treefmt-nix",
-    "rev": "36bb2486e0426bb2b4bee60f62378aa45f8a74e2",
-    "narHash": "sha256-gd/ELBtxxNGVD6f4pGBsQw3E/Yd6u0qfbZHT2E7NGvQ=",
-    "lastModified": 1795894162,
+    "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+    "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+    "lastModified": 1796276933,
     "public": true
   },
   "unify": {
@@ -133,9 +133,9 @@
     "type": "github",
     "owner": "Vortriz",
     "repo": "vpkgs",
-    "rev": "dbcc3fb580a1b2ec3fcf590d6264e3d207095209",
-    "narHash": "sha256-ZHoXrZ2nRgRcXPlzSx0oPOrfGKkkfAOpCpwcFh3iBuA=",
-    "lastModified": 1796207920,
+    "rev": "e84c5fc6d6c2f25e451fe54cbc29f02bc4542871",
+    "narHash": "sha256-totiqr7cWAHdywaNBG6EFzT8blj8UWIElLfKEPTeKvw=",
+    "lastModified": 1796369408,
     "public": true
   }
 }
