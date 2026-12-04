@@ -65,18 +65,19 @@
                         ]
                 );
 
-                systemd.user.services.espanso = lib.mkForce {
-                    Unit = {
-                        Description = "Espanso daemon";
-                    };
-                    Service = {
-                        ExecStart = "${osConfig.security.wrapperDir}/espanso daemon";
-                        Restart = "on-failure";
-                    };
-                    Install = {
-                        WantedBy = [ "default.target" ];
-                    };
-                };
+                systemd.user.services.espanso.Service.ExecStart =
+                    lib.mkForce "${osConfig.security.wrapperDir}/espanso daemon";
+
+                wayland.windowManager.niri.settings._children = [
+                    {
+                        window-rule = {
+                            _children = [ { match._props.app-id = "Espanso.SyncTool"; } ];
+
+                            open-floating = true;
+                            opacity = 0.0;
+                        };
+                    }
+                ];
             };
     };
 }

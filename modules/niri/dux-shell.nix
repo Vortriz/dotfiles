@@ -6,6 +6,7 @@
 
         home =
             {
+                config,
                 lib,
                 pkgs,
                 ...
@@ -19,6 +20,8 @@
                                 _props.allow-when-locked = true;
                             }
                         );
+
+                        inherit (config.lib.stylix.colors.withHashtag) base0E;
                     in
                     {
                         _children = [
@@ -32,6 +35,18 @@
                                 include = {
                                     _props.optional = true;
                                     _args = [ "dms/layout.kdl" ];
+                                };
+                            }
+
+                            {
+                                window-rule = {
+                                    _children = [ { match._props.title = "System Monitor"; } ];
+
+                                    default-window-height.proportion = 0.6;
+                                    default-column-width.proportion = 0.6;
+
+                                    focus-ring.active-color = base0E;
+                                    border.active-color = base0E;
                                 };
                             }
                         ];

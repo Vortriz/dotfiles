@@ -4,9 +4,6 @@
             config,
             ...
         }:
-        let
-            inherit (config.lib.stylix) colors;
-        in
         {
             wayland.windowManager.niri.settings._children = [
                 # general rules
@@ -62,14 +59,12 @@
                         border = {
                             on = [ ];
                             width = 2;
-                            inactive-color = colors.withHashtag.base03;
+                            inactive-color = config.lib.stylix.colors.withHashtag.base03;
                         };
                         shadow.on = [ ];
 
                         _children = [
                             { match._props.app-id = "org.gnome.Calculator"; }
-                            { match._props.app-id = "it.catboy.ripdrag"; }
-                            { match._props.app-id = "zenity"; }
                             { match._props.title = "System Monitor"; }
                             { match._props.app-id = "art.fatdawlf.Piccolo"; }
                         ];
@@ -111,42 +106,6 @@
                             { match._props.title = "Vicinae Settings"; }
                             { match._props.app-id = "dev.zed.Zed"; }
                         ];
-                    };
-                }
-
-                # specific window rules
-                {
-                    window-rule = {
-                        _children = [ { match._props.title = "System Monitor"; } ];
-
-                        default-window-height.proportion = 0.6;
-                        default-column-width.proportion = 0.6;
-
-                        focus-ring.active-color = colors.withHashtag.base0E;
-                        border.active-color = colors.withHashtag.base0E;
-                    };
-                }
-                {
-                    window-rule = {
-                        _children = [ { match._props.app-id = "it.catboy.ripdrag"; } ];
-
-                        focus-ring.active-color = colors.withHashtag.base0F;
-                        border.active-color = colors.withHashtag.base0F;
-                    };
-                }
-                {
-                    window-rule = {
-                        _children = [ { match._props.app-id = "com.github.th-ch.youtube-music"; } ];
-
-                        default-column-width.proportion = 0.7;
-                        default-window-height.proportion = 0.7;
-                    };
-                }
-                {
-                    window-rule = {
-                        _children = [ { match._props.app-id = "Espanso.SyncTool"; } ];
-
-                        open-floating = true;
                     };
                 }
 
