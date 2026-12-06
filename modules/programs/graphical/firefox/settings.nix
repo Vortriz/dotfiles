@@ -52,6 +52,7 @@
                     "toolkit.telemetry.enabled" = false;
                     "toolkit.telemetry.server" = "data:,";
                     "toolkit.telemetry.unified" = false;
+                    "ui.popup.disable_autohide" = false;
                     "ui.systemUsesDarkTheme" = 1;
                     # keep-sorted end
                 };
