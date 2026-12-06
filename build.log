@@ -27998,3 +27998,27 @@ REMOVED (1)
 
 PATHS: 2530 -> 2536 (+56, -50)
 SIZE: 20.8 GiB -> 20.8 GiB (+304 KiB)
+
+---
+
+06/12/26 11:09:52 AM IST
+<<< /nix/store/szfnqnm1572lzal0iwynqcb8rn0flcyc-nixos-system-sagittarius-27.05.20261201.c555305
+>>> /nix/store/v3ff9pw3garif61h0kiq7yd5d4j6j6x9-nixos-system-sagittarius-27.05.20261201.c555305
+
+CHANGED (2)
+[U*] niri                          26.04-unstable-2026-12-04, 26.04-unstable-2026-12-04-fish-completions -> 26.04-unstable-2026-12-05, 26.04-unstable-2026-12-05-fish-completions, +33.1 KiB
+[U.] xwayland-satellite            0.8.3-unstable-2026-12-02, 0.8.3-unstable-2026-12-02-fish-completions, 0.8.3-unstable-2026-12-02-man -> 0.8.3-unstable-2026-12-04, 0.8.3-unstable-2026-12-04-fish-completions, 0.8.3-unstable-2026-12-04-man
+
+ADDED (9)
+[A.] perl5.42.3-Archive-Zip        1.68, +219 KiB
+[A.] perl5.42.3-Compress-Raw-Lzma  2.206, +107 KiB
+[A.] perl5.42.3-File-Slurper       0.014, +9.17 KiB
+[A.] perl5.42.3-Getopt-Long        2.58, +91.4 KiB
+[A.] perl5.42.3-IO-Compress-Brotli 0.019, +40.5 KiB
+[A.] perl5.42.3-Image-ExifTool     13.60, +20.0 MiB
+[A.] perl5.42.3-SUPER              1.20190531, +9.33 KiB
+[A.] perl5.42.3-Sub-Identify       0.14, +23.3 KiB
+[A.] perl5.42.3-Test-MockModule    0.177.0, +18.5 KiB
+
+PATHS: 2536 -> 2545 (+54, -45)
+SIZE: 20.8 GiB -> 20.8 GiB (+20.6 MiB)
