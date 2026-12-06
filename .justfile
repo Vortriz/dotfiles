@@ -26,7 +26,7 @@ system := `echo $system`
 
 [group('SYSTEM')]
 @deploy *args: check
-    nh os boot -H sagittarius -d always {{ args }}
+    nh os switch -H sagittarius -d always {{ args }}
 
     echo -e "\n---\n\n$(date '+%x %X')" >> build.log
     just get-diff >> build.log
