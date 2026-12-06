@@ -210,6 +210,7 @@
                     extraPackages = with pkgs; [
                         # keep-sorted start
                         bat # yafg
+                        exiftool # "Show EXIF" opener
                         ffmpeg-full # mediainfo-yazi
                         fzf # yafg
                         glib # gvfs-yazi
