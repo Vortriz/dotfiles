@@ -134,9 +134,9 @@
     "type": "github",
     "owner": "Vortriz",
     "repo": "vpkgs",
-    "rev": "0983834961beddaf683e796627bb3574a7633abe",
-    "narHash": "sha256-w1ZIUOF0q30ZRfyMAbcBpG0EDxz+SCU5a5kZld7jsLU=",
-    "lastModified": 1796452445,
+    "rev": "3a7240185fed40341b0848907fbf64eac594ae4c",
+    "narHash": "sha256-DNxdcsVo/XuDNI6YswqWuSl1SaiQz3NkjgseeQpOv28=",
+    "lastModified": 1796566281,
     "public": true
   }
 }

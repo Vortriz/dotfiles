@@ -4,6 +4,10 @@
 }:
 {
     unify.home =
+        {
+            pkgs,
+            ...
+        }:
         let
             inherit (inputs) shyfox;
         in
@@ -20,5 +24,7 @@
                 };
                 extraConfig = builtins.readFile "${shyfox}/user.js";
             };
+
+            home.packages = [ pkgs.fxcss ];
         };
 }
