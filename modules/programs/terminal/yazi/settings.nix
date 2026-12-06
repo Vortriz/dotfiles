@@ -12,6 +12,13 @@
             };
 
             opener = {
+                open = [
+                    {
+                        run = "xdg-open %s1";
+                        orphan = true;
+                        desc = "Open";
+                    }
+                ];
                 edit-doc = [
                     {
                         run = "onlyoffice-desktopeditors %s";
