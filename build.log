@@ -28022,3 +28022,15 @@ ADDED (9)
 
 PATHS: 2536 -> 2545 (+54, -45)
 SIZE: 20.8 GiB -> 20.8 GiB (+20.6 MiB)
+
+---
+
+08/12/26 01:38:18 PM IST
+<<< /nix/store/v3ff9pw3garif61h0kiq7yd5d4j6j6x9-nixos-system-sagittarius-27.05.20261201.c555305
+>>> /nix/store/90af42v6glhv7f0swygac5ig57czxzlf-nixos-system-sagittarius-27.05.20261201.c555305
+
+ADDED (1)
+[A.] fxcss 0.27.0, 0.27.0-fish-completions, +2.97 MiB
+
+PATHS: 2545 -> 2547 (+18, -16)
+SIZE: 20.8 GiB -> 20.8 GiB (+2.97 MiB)
