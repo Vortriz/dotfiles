@@ -28034,3 +28034,42 @@ ADDED (1)
 
 PATHS: 2545 -> 2547 (+18, -16)
 SIZE: 20.8 GiB -> 20.8 GiB (+2.97 MiB)
+
+---
+
+09/12/26 06:25:02 PM IST
+<<< /nix/store/90af42v6glhv7f0swygac5ig57czxzlf-nixos-system-sagittarius-27.05.20261201.c555305
+>>> /nix/store/sgc9bb22n83zrmk7h5vgyajaj1pf4k12-nixos-system-sagittarius-27.05.20261206.f13cc22
+
+CHANGED (23)
+[U.] acpi-call                1.2.2-7.3.7 -> 1.2.2-7.3.8
+[U.] breeze                   6.8.3 -> 6.8.4
+[U.] firefox                  161.0, 161.0-fish-completions -> 161.0.1, 161.0.1-fish-completions
+[U.] firefox-unwrapped        161.0 -> 161.0.1, -755 KiB
+[U.] gh                       2.106.0, 2.106.0-fish-completions -> 2.106.1, 2.106.1-fish-completions, +268 KiB
+[U.] initrd-linux             7.3.7 -> 7.3.8
+[U.] kdecoration              6.8.3 -> 6.8.4
+[U.] layer-shell-qt           6.8.3 -> 6.8.4
+[U.] linux                    7.3.7, 7.3.7-modules ×2 -> 7.3.8, 7.3.8-modules ×2, +88.9 KiB
+[U.] llama-cpp                1.1.0, 1.1.0-dev -> 1.1.1, 1.1.1-dev, +536 KiB
+[U.] matio                    1.5.30 -> 1.6.0, -21.3 KiB
+[U*] niri                     26.04-unstable-2026-12-05, 26.04-unstable-2026-12-05-fish-completions -> 26.04-unstable-2026-12-09, 26.04-unstable-2026-12-09-fish-completions, -18.6 KiB
+[U.] nixos-system-sagittarius 27.05.20261201.c555305 -> 27.05.20261206.f13cc22
+[U.] python3.14-cyclopts      5.5.3 -> 5.6.0, +9.27 KiB
+[U.] tombi                    1.11.3 -> 1.11.4, +352 KiB
+[U.] ty                       0.0.110 -> 1.1.0, +571 KiB
+[U.] unifont                  18.0.01, 18.0.01-bin, 18.0.01-man -> 18.0.02, 18.0.02-bin, 18.0.02-man, +824 KiB
+[U.] vencord                  1.15.17 -> 1.15.20, +291 KiB
+[U.] vesktop                  1.6.9, 1.6.9-fish-completions -> 1.7.2, 1.7.2-fish-completions, +507 KiB
+[U.] vscode                   1.148.0, 1.148.0-fish-completions -> 1.149.0, 1.149.0-fish-completions, -33.0 MiB
+[U.] zed-editor               1.30.2 -> 1.31.0, +4.97 MiB
+[U.] zed-editor-wrapped       1.30.2, 1.30.2-fish-completions -> 1.31.0, 1.31.0-fish-completions
+[U.] zoxide                   0.10.0, 0.10.0-fish-completions -> 0.11.0, 0.11.0-fish-completions, +49.7 KiB
+
+REMOVED (1)
+[R.] libz                     1.2.8.2025.03.07, -108 KiB
+
+PATHS: 2547 -> 2546 (+209, -210)
+SIZE: 20.8 GiB -> 20.8 GiB (-24.7 MiB)
+
+NOTE: 5 hidden (--full to show)
