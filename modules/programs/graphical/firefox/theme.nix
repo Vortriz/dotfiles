@@ -22,7 +22,6 @@
                     "shyfox.disable.floating.search" = true;
                     "sidebar.revamp" = false;
                 };
-                extraConfig = builtins.readFile "${shyfox}/user.js";
             };
 
             home.packages = [ pkgs.fxcss ];

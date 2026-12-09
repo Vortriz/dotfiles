@@ -67,6 +67,6 @@ group = "cached"
 
 # Non-flake
 [inputs.shyfox]
-url = "gh:Vortriz/ShyFox"
+# url = "gh:Vortriz/ShyFox"
 type = "fetch"
-# url = "local:others/ShyFox?ref=nova-fixes"
+url = "local:others/ShyFox?ref=nova"
