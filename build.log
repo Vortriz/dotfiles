@@ -28073,3 +28073,50 @@ PATHS: 2547 -> 2546 (+209, -210)
 SIZE: 20.8 GiB -> 20.8 GiB (-24.7 MiB)
 
 NOTE: 5 hidden (--full to show)
+
+---
+
+11/12/26 08:33:15 PM IST
+<<< /nix/store/sgc9bb22n83zrmk7h5vgyajaj1pf4k12-nixos-system-sagittarius-27.05.20261206.f13cc22
+>>> /nix/store/mbrl8xpsryc635x2rf5lljil826v5l6b-nixos-system-sagittarius-27.05.20261209.a349d4b
+
+CHANGED (29)
+[U.] fastfetch                2.71.0, 2.71.0-fish-completions, 2.71.0-man -> 2.72.0, 2.72.0-fish-completions, 2.72.0-man
+[U.] fastfetch-unwrapped      2.71.0, 2.71.0-man -> 2.72.0, 2.72.0-man, +8.14 KiB
+[U.] firefox                  161.0.1, 161.0.1-fish-completions -> 162.0, 162.0-fish-completions
+[U.] firefox-unwrapped        161.0.1 -> 162.0, +2.71 MiB
+[U.] freerdp                  3.33.1 -> 3.34.0, +518 KiB
+[U.] fxcss                    0.27.0, 0.27.0-fish-completions -> 0.28.0, 0.28.0-fish-completions, +51.5 KiB
+[U*] gamescope                3.17.0, <unchanged> -> 3.17.1, <unchanged>, -441 KiB
+[U.] gnuplot                  6.0.5 -> 6.0.6
+[U.] just-lsp                 0.11.2 -> 0.13.0, +278 KiB
+[U.] libinput                 <unchanged> -> 1.31.3-dev, <unchanged>, +241 KiB
+[U.] mediainfo.yazi           0-unstable-2026-09-08 -> 0-unstable-2026-11-29
+[U.] mesa                     26.3.1 ×2 -> 26.3.2 ×2, +83.5 KiB
+[U.] mount.yazi               0-unstable-2026-11-09 -> 0-unstable-2026-12-02
+[U*] niri                     26.04-unstable-2026-12-09, 26.04-unstable-2026-12-09-fish-completions -> 26.04-unstable-2026-12-11, 26.04-unstable-2026-12-11-fish-completions, +80.7 KiB
+[U.] nixos-system-sagittarius 27.05.20261206.f13cc22 -> 27.05.20261209.a349d4b
+[U.] nss                      3.133, <unchanged> -> 3.134, <unchanged>
+[U.] ntfs3g                   2026.9.28 -> 2026.11.30
+[U.] python3.14-cyclopts      5.6.0 -> 5.7.3, +22.0 KiB
+[U.] python3.14-pem           23.1.0 -> 26.1.0
+[U.] resvg                    0.50.0 -> 0.51.0, +1.34 MiB
+[U.] rust-analyzer            2026-11-23 -> 2026-12-07
+[U.] rust-analyzer-unwrapped  2026-11-23 -> 2026-12-07, -223 KiB
+[U*] sudo-rs                  0.2.15, 0.2.15_fish-completions -> 0.2.16, 0.2.16_fish-completions, +28.3 KiB
+[U.] surge-downloader         0.13.0, 0.13.0-fish-completions -> 0.13.1, 0.13.1-fish-completions, +252 KiB
+[U.] vicinae                  0.30.1, 0.30.1-fish-completions -> 0.31.0, 0.31.0-fish-completions, +2.82 MiB
+[U.] vips                     8.18.8 -> 8.19.0, +130 KiB
+[U.] vscode                   1.149.0, 1.149.0-fish-completions -> 1.150.0, 1.150.0-fish-completions, -109 MiB
+[U*] wireplumber              0.5.19, 0.5.19_fish-completions -> 0.5.20, 0.5.20_fish-completions, +12.2 KiB
+[U.] zotero                   10.0.9, 10.0.9-fish-completions -> 10.0.10, 10.0.10-fish-completions, +14.9 KiB
+
+ADDED (3)
+[A.] libliftoff               0.5.0, +51.4 KiB
+[A.] libxcb-errors            1.0.1, +47.3 KiB
+[A.] wlroots                  0.20.2, +2.11 MiB
+
+PATHS: 2546 -> 2550 (+205, -201)
+SIZE: 20.8 GiB -> 20.7 GiB (-102 MiB)
+
+NOTE: 3 hidden (--full to show)
