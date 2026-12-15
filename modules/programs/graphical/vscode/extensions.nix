@@ -27,8 +27,6 @@
                 # keep-sorted start
                 donjayamanne.githistory
                 elijah-potter.harper
-                github.copilot
-                github.copilot-chat
                 jock.svg
                 mkhl.direnv
                 ms-vsliveshare.vsliveshare

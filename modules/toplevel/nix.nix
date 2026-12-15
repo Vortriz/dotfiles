@@ -46,6 +46,7 @@
                         warn-dirty = false;
                         use-xdg-base-directories = true;
                         allow-import-from-derivation = false;
+                        narinfo-cache-negative-ttl = 600;
                     };
                     channel.enable = false;
 

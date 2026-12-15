@@ -23,9 +23,9 @@
                             mediainfo
                             mount
                             office
+                            omni-trash
                             ouch
                             piper
-                            restore
                             smart-enter
                             smart-filter
                             starship
@@ -145,18 +145,18 @@
                             desc = "Open the drive mount manager";
                         }
 
+                        # omni-trash
+                        {
+                            on = "R";
+                            run = "plugin omni-trash";
+                            desc = "Open Omni Trash";
+                        }
+
                         # ouch
                         {
                             on = "C";
                             run = "plugin ouch --args=zip";
                             desc = "Compress with ouch";
-                        }
-
-                        # restore
-                        {
-                            on = "R";
-                            run = "plugin restore";
-                            desc = "Restore last deleted files/folders";
                         }
 
                         # smart-enter
@@ -211,17 +211,16 @@
                         # keep-sorted start
                         bat # yafg
                         exiftool # "Show EXIF" opener
-                        ffmpeg-full # mediainfo-yazi
+                        ffmpeg-full # mediainfo
                         fzf # yafg
-                        glib # gvfs-yazi
-                        glow # glow-yazi
+                        glow # glow
                         imagemagick # zoom
                         libreoffice # office
-                        mediainfo # mediainfo-yazi
-                        ouch # ouch-yazi
+                        mediainfo # mediainfo
+                        ouch # ouch
                         poppler-utils # office
                         ripgrep # yafg
-                        trash-cli # restore-yazi
+                        trash-cli # omni-trash
                         util-linux # mount
                         # keep-sorted end
                     ];
