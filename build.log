@@ -28120,3 +28120,167 @@ PATHS: 2546 -> 2550 (+205, -201)
 SIZE: 20.8 GiB -> 20.7 GiB (-102 MiB)
 
 NOTE: 3 hidden (--full to show)
+
+---
+
+16/12/26 01:01:30 AM IST
+<<< /nix/store/mbrl8xpsryc635x2rf5lljil826v5l6b-nixos-system-sagittarius-27.05.20261209.a349d4b
+>>> /nix/store/727v0msq5dq8wrm5889pqmyw62r2rqzl-nixos-system-sagittarius-27.05.20261213.39b5f66
+
+CHANGED (136)
+[U.] Better-BibTeX-for-Zotero                             9.0.77 -> 9.0.81, +712 KiB
+[U.] ada                                                  4.0.0 -> 4.1.1, +286 KiB
+[U.] android-tools                                        37.0.0p1, 37.0.0p1-fish-completions -> 37.0.1, 37.0.1-fish-completions, +3.05 MiB
+[U.] antigravity-cli                                      1.5.21, 1.5.21-fish-completions -> 1.5.29, 1.5.29-fish-completions, +45.5 MiB
+[U.] attica                                               6.32.0 -> 6.33.0
+[U.] aws-lc                                               5.14.0 -> 5.15.0
+[U.] breeze-icons                                         6.32.0 -> 6.33.0, +66.9 KiB
+[U.] dhcpcd                                               10.5.2 -> 10.5.3
+[U.] expat                                                2.10.0 ×2, 2.10.0-dev -> 2.11.0 ×2, 2.11.0-dev, +28.9 KiB
+[U.] fmt                                                  12.2.0 -> 12.2.1
+[U*] fontconfig                                           2.18.3 ×2, 2.18.3-bin, 2.18.3-dev, 2.18.3_fish-completions, 2.18.3-lib ×2 -> 2.18.4 ×2, 2.18.4-bin, 2.18.4-dev, 2.18.4_fish-completions, 2.18.4-lib ×2, +8.14 KiB
+[U.] frameworkintegration                                 6.32.0 -> 6.33.0
+[U.] fxcss                                                0.28.0, 0.28.0-fish-completions -> 0.29.0, 0.29.0-fish-completions, +439 KiB
+[U.] getconf-glibc                                        2.44-57 -> 2.44-79
+[U*] getent-glibc                                         2.44-57 -> 2.44-79
+[U.] gh                                                   2.106.1, 2.106.1-fish-completions -> 2.107.0, 2.107.0-fish-completions, +43.8 KiB
+[U*] glibc                                                2.44-57 ×2, 2.44-57-bin ×2, 2.44-57-dev, 2.44-57-getent -> 2.44-79 ×2, 2.44-79-bin ×2, 2.44-79-dev, 2.44-79-getent
+[U*] glibc-locales                                        2.44-57 ×2 -> 2.44-79 ×2
+[U.] glibc-multi                                          2.44-57, 2.44-57-bin -> 2.44-79, 2.44-79-bin
+[U.] glow                                                 3.0.0 -> 3.1.0, +2.03 MiB
+[U.] gnutls                                               3.8.13 ×2 -> 3.8.14 ×2, +150 KiB
+[U.] hdrhistogram_c                                       0.11.10 -> 0.12.1, +360 KiB
+[U.] hyprgraphics                                         0.6.0 -> 0.8.0, +90.8 KiB
+[U.] hyprutils                                            0.14.4 -> 0.14.5
+[U.] imagemagick                                          7.1.2-36, 7.1.2-36-fish-completions -> 7.1.2-37, 7.1.2-37-fish-completions, +155 KiB
+[U.] karchive                                             6.32.0 -> 6.33.0
+[U.] kauth                                                6.32.0 -> 6.33.0, -12.1 KiB
+[U.] kbookmarks                                           6.32.0 -> 6.33.0
+[U.] kcmutils                                             6.32.0 -> 6.33.0, -18.9 KiB
+[U.] kcodecs                                              6.32.0 -> 6.33.0
+[U.] kcolorscheme                                         6.32.0 -> 6.33.0
+[U.] kcompletion                                          6.32.0 -> 6.33.0
+[U.] kconfig                                              6.32.0 -> 6.33.0, +55.5 KiB
+[U.] kconfigwidgets                                       6.32.0 -> 6.33.0
+[U.] kcoreaddons                                          6.32.0 -> 6.33.0, +10.4 KiB
+[U.] kcrash                                               6.32.0 -> 6.33.0
+[U.] kdbusaddons                                          6.32.0 -> 6.33.0, -11.1 KiB
+[U.] kdeclarative                                         6.32.0 -> 6.33.0
+[U.] kdegraphics-mobipocket                               26.08.3 -> 26.12.0
+[U.] kdoctools                                            6.32.0 -> 6.33.0, -69.3 KiB
+[U.] kfilemetadata                                        6.32.0 -> 6.33.0, +65.6 KiB
+[U.] kglobalaccel                                         6.32.0 -> 6.33.0
+[U.] kguiaddons                                           6.32.0 -> 6.33.0
+[U.] ki18n                                                6.32.0 -> 6.33.0, -17.4 KiB
+[U.] kiconthemes                                          6.32.0 -> 6.33.0, +8.71 KiB
+[U.] kimageformats                                        6.32.0 -> 6.33.0, -12.2 KiB
+[U.] kio                                                  6.32.0 -> 6.33.0, +221 KiB
+[U.] kirigami                                             6.32.0 -> 6.33.0, +158 KiB
+[U.] kitemmodels                                          6.32.0 -> 6.33.0
+[U.] kitemviews                                           6.32.0 -> 6.33.0
+[U.] kjobwidgets                                          6.32.0 -> 6.33.0
+[U.] knewstuff                                            6.32.0 -> 6.33.0, -17.0 KiB
+[U.] knotifications                                       6.32.0 -> 6.33.0
+[U.] kpackage                                             6.32.0 -> 6.33.0
+[U*] kpmcore                                              26.08.3 -> 26.12.0, +358 KiB
+[U.] kservice                                             6.32.0 -> 6.33.0, +13.0 KiB
+[U*] ksystemlog                                           26.08.3 -> 26.12.0, +23.7 KiB
+[U.] ktextwidgets                                         6.32.0 -> 6.33.0
+[U.] kwallet                                              6.32.0 -> 6.33.0, +34.0 KiB
+[U.] kwidgetsaddons                                       6.32.0 -> 6.33.0, -12.1 KiB
+[U.] kwindowsystem                                        6.32.0 -> 6.33.0, -20.0 KiB
+[U.] kxmlgui                                              6.32.0 -> 6.33.0
+[U.] libdwarf                                             2.3.3-lib -> 2.3.4-lib
+[U.] libffi                                               3.8.0 ×2, 3.8.0-dev -> 3.8.1 ×2, 3.8.1-dev, -8.90 KiB
+[U.] libfontenc                                           1.1.9 -> 1.1.10
+[U.] libinput                                             1.31.3, 1.31.3-dev -> 1.32.0, 1.32.0-dev
+[U.] libseccomp                                           2.6.1-lib -> 2.6.2-lib
+[U.] libxfont_2                                           2.0.9 -> 2.0.10
+[U.] libyaml                                              0.2.5 ×2 -> 0.2.6 ×2
+[U*] linux-pam                                            1.7.2 -> 1.7.3, +15.6 KiB
+[U.] lua-language-server                                  3.19.2 -> 3.19.4, +111 KiB
+[U.] nbytes                                               0.1.4 -> 0.1.5
+[U*] niri                                                 26.04-unstable-2026-12-11, 26.04-unstable-2026-12-11-fish-completions -> 26.04-unstable-2026-12-12, 26.04-unstable-2026-12-12-fish-completions, +15.4 KiB
+[U.] nixos-system-sagittarius                             27.05.20261209.a349d4b -> 27.05.20261213.39b5f66
+[U.] nodejs                                               26.14.0, <unchanged> -> 26.15.0, <unchanged>
+[U.] nodejs-slim                                          26.14.0, 26.14.0-npm, <unchanged> -> 26.15.0, 26.15.0-npm, <unchanged>, +43.0 KiB
+[U.] nss                                                  3.134, <unchanged> -> 3.135, <unchanged>
+[U.] openexr                                              3.5.2 -> 3.5.4, +42.7 KiB
+[U.] oxygen-icons                                         6.32.0 -> 6.33.0, +7.64 MiB
+[U*] partitionmanager                                     26.08.3 -> 26.12.0, +365 KiB
+[U*] pipewire                                             1.6.11 ×2, 1.6.11-dev -> 1.6.12 ×2, 1.6.12-dev, +17.4 KiB
+[U.] python3.14-cyclopts                                  5.7.3 -> 5.7.5, +25.3 KiB
+[U.] python3.14-dnspython                                 2.9.0 -> 2.9.2, +50.6 KiB
+[U.] python3.14-pyyaml                                    6.0.3 -> 6.0.4, +11.5 KiB
+[U.] qqc2-desktop-style                                   6.32.0 -> 6.33.0
+[U.] qt3d                                                 6.12.0 -> 6.12.1, +14.5 KiB
+[U.] qt5compat                                            6.12.0 -> 6.12.1, +38.4 KiB
+[U.] qtbase                                               6.12.0, 6.12.0-dev, 6.12.0-only-plugins-qml, <unchanged> -> 6.12.1, 6.12.1-dev, 6.12.1-only-plugins-qml, <unchanged>, +234 KiB
+[U.] qtcharts                                             6.12.0 -> 6.12.1
+[U.] qtconnectivity                                       6.12.0 -> 6.12.1
+[U.] qtdatavis3d                                          6.12.0 -> 6.12.1
+[U.] qtdeclarative                                        6.12.0, 6.12.0-dev, <unchanged> -> 6.12.1, 6.12.1-dev, <unchanged>, +1.20 MiB
+[U.] qtgraphs                                             6.12.0 -> 6.12.1, +81.0 KiB
+[U.] qthttpserver                                         6.12.0 -> 6.12.1
+[U.] qtimageformats                                       6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev
+[U.] qtlanguageserver                                     6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev
+[U.] qtlocation                                           6.12.0 -> 6.12.1
+[U.] qtmultimedia                                         6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev, +300 KiB
+[U.] qtnetworkauth                                        6.12.0 -> 6.12.1
+[U.] qtpositioning                                        6.12.0 -> 6.12.1
+[U.] qtquick3d                                            6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev, +41.6 KiB
+[U.] qtremoteobjects                                      6.12.0 -> 6.12.1, +18.0 KiB
+[U.] qtscxml                                              6.12.0 -> 6.12.1
+[U.] qtsensors                                            6.12.0 -> 6.12.1
+[U.] qtserialbus                                          6.12.0 -> 6.12.1, +13.9 KiB
+[U.] qtserialport                                         6.12.0 -> 6.12.1
+[U.] qtshadertools                                        6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev
+[U.] qtspeech                                             6.12.0 -> 6.12.1
+[U.] qtsvg                                                6.12.0, 6.12.0-dev, <unchanged> -> 6.12.1, 6.12.1-dev, <unchanged>, +18.5 KiB
+[U.] qttools                                              6.12.0, <unchanged> -> 6.12.1, <unchanged>, +95.3 KiB
+[U.] qttranslations                                       6.12.0, <unchanged> -> 6.12.1, <unchanged>, +181 KiB
+[U.] qtvirtualkeyboard                                    6.12.0, 6.12.0-dev -> 6.12.1, 6.12.1-dev
+[U.] qtwayland                                            6.12.0, <unchanged> -> 6.12.1, <unchanged>, -8.13 KiB
+[U.] qtwebchannel                                         6.12.0 -> 6.12.1
+[U.] qtwebsockets                                         6.12.0 -> 6.12.1, +12.6 KiB
+[U.] qtwebview                                            6.12.0 -> 6.12.1
+[U.] rclone                                               1.76.0, 1.76.0-fish-completions, 1.76.0-man -> 1.76.1, 1.76.1-fish-completions, 1.76.1-man, -954 KiB
+[U.] rdma-core                                            65.0 -> 66.0, +15.4 KiB
+[U.] s2n-tls                                              1.7.12 -> 1.7.14, +9.33 KiB
+[U*] shadow                                               4.20.3, 4.20.3-man, 4.20.3-su -> 4.20.4, 4.20.4-man, 4.20.4-su
+[U.] solid                                                6.32.0 -> 6.33.0
+[U.] sonnet                                               6.32.0 -> 6.33.0
+[U.] sqlite                                               3.54.0 ×2, 3.54.0-bin, 3.54.0-dev -> 3.54.1 ×2, 3.54.1-bin, 3.54.1-dev, +18.5 KiB
+[U.] starship                                             1.27.0, 1.27.0-fish-completions -> 1.28.0, 1.28.0-fish-completions, -442 KiB
+[U.] syndication                                          6.32.0 -> 6.33.0, -16.0 KiB
+[U.] syntax-highlighting                                  6.32.0 -> 6.33.0, +40.7 KiB
+[U.] telegram-desktop                                     7.4.4, 7.4.4-fish-completions -> 7.5.3, 7.5.3-fish-completions, +35.3 MiB
+[U.] tinymist                                             0.15.12 -> 0.15.14, +265 KiB
+[U.] ty                                                   1.1.0 -> 1.3.0, +853 KiB
+[U.] vscode-extension-myriad-dreamin-tinymist             0.15.12 -> 0.15.14
+[U.] vscode-extension-shd101wyy-markdown-preview-enhanced 0.8.41 -> 0.8.42, +1.57 MiB
+[U*] wireplumber                                          0.5.20, 0.5.20_fish-completions -> 0.5.21, 0.5.21_fish-completions
+[U.] xwayland-satellite                                   0.8.3-unstable-2026-12-04, 0.8.3-unstable-2026-12-04-fish-completions, 0.8.3-unstable-2026-12-04-man -> 0.8.3-unstable-2026-12-15, 0.8.3-unstable-2026-12-15-fish-completions, 0.8.3-unstable-2026-12-15-man, -19.5 KiB
+[U.] zed-editor                                           1.31.0 -> 1.32.0, +655 KiB
+[U.] zed-editor-wrapped                                   1.31.0, 1.31.0-fish-completions -> 1.32.0, 1.32.0-fish-completions
+[U*] zstd                                                 1.5.7 ×2, 1.5.7-bin, 1.5.7-dev -> 1.6.0 ×2, 1.6.0-bin, 1.6.0-dev, +65.4 KiB
+
+ADDED (6)
+[A+] nixos-rebuild                                        27.05, 27.05_fish-completions, +418 KiB
+[A.] omni-trash.yazi                                      0-unstable-2026-06-10, +543 KiB
+[A.] tinyasr                                              0-unstable-2026-11-25, +1.24 MiB
+[A.] tinylid                                              0-unstable-2026-12-07, +478 KiB
+[A.] tmarkdown                                            0-unstable-2026-12-03, +831 KiB
+[A.] tmath                                                0-unstable-2026-12-03, +1.89 MiB
+
+REMOVED (5)
+[R.] crc32c                                               1.1.2, -33.1 KiB
+[R-] nixos-rebuild-ng                                     27.05, 27.05_fish-completions, -419 KiB
+[R.] restore.yazi                                         0-unstable-2026-09-08, -50.8 KiB
+[R.] vscode-extension-github-copilot                      1.388.0, -73.3 MiB
+[R.] vscode-extension-github-copilot-chat                 0.48.1, -74.9 MiB
+
+PATHS: 2550 -> 2551 (+2514, -2513)
+SIZE: 20.7 GiB -> 20.6 GiB (-40.8 MiB)
+
+NOTE: 34 hidden (--full to show)
