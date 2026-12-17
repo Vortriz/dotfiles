@@ -28284,3 +28284,54 @@ PATHS: 2550 -> 2551 (+2514, -2513)
 SIZE: 20.7 GiB -> 20.6 GiB (-40.8 MiB)
 
 NOTE: 34 hidden (--full to show)
+
+---
+
+17/12/26 08:03:29 PM IST
+<<< /nix/store/727v0msq5dq8wrm5889pqmyw62r2rqzl-nixos-system-sagittarius-27.05.20261213.39b5f66
+>>> /nix/store/ni5pca6z7qgsryvpwcyg56sbxa4fklbg-nixos-system-sagittarius-27.05.20261215.0e38b80
+
+CHANGED (30)
+[U.] acpi-call                                             1.2.2-7.3.8 -> 1.2.2-7.3.9
+[U.] boost                                                 1.89.0, <unchanged> -> 1.93.0, <unchanged>, -378 KiB
+[U*] cups                                                  <unchanged> -> 2.4.20-man, <unchanged>, +92.6 KiB
+[U*] dbus                                                  <unchanged> -> 1.16.4-man, <unchanged>, +34.3 KiB
+[U.] fresh                                                 0.5.4, 0.5.4-fish-completions -> 0.5.11, 0.5.11-fish-completions, +5.92 MiB
+[U.] fzf                                                   0.75.0, 0.75.0-fish-completions, 0.75.0-man -> 0.76.0, 0.76.0-fish-completions, 0.76.0-man, +150 KiB
+[U.] initrd-linux                                          7.3.8 -> 7.3.9, +62.1 KiB
+[U.] just-lsp                                              0.13.0 -> 0.13.1
+[U.] krb5                                                  <unchanged> -> 1.22.3, <unchanged>, +1.30 MiB
+[U.] libx11                                                <unchanged> -> 1.8.14-man, <unchanged>, +936 KiB
+[U.] libxcb                                                <unchanged> -> 1.17.0-man, <unchanged>, +1.12 MiB
+[U.] libxext                                               <unchanged> -> 1.3.7-man, <unchanged>, +57.4 KiB
+[U.] linux                                                 7.3.8, 7.3.8-modules ×2 -> 7.3.9, 7.3.9-modules ×2
+[U*] nix                                                   2.36.0 ×2, <unchanged> -> 2.36.1 ×2, <unchanged>
+[U.] nix-cmd                                               2.36.0, <unchanged> -> 2.36.1, <unchanged>, +9.00 KiB
+[U.] nix-expr                                              2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-fetchers                                          2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-flake                                             2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-main                                              2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-nswrapper                                         2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-store                                             2.36.0, <unchanged> -> 2.36.1, <unchanged>, +22.8 KiB
+[U.] nix-util                                              2.36.0, <unchanged> -> 2.36.1, <unchanged>, +344 KiB
+[U.] nixos-system-sagittarius                              27.05.20261213.39b5f66 -> 27.05.20261215.0e38b80
+[U.] nss                                                   <unchanged> -> 3.125.1-man, <unchanged>, +62.0 KiB
+[U.] openssl                                               <unchanged> -> 3.5.9-man, <unchanged>, +3.93 MiB
+[U.] starship.yazi                                         0-unstable-2026-08-17 -> 0-unstable-2026-12-13
+[U.] ty                                                    1.3.0 -> 1.4.0, +158 KiB
+[U*] upower                                                1.91.5, 1.91.5_fish-completions -> 1.91.6, 1.91.6_fish-completions, +18.5 KiB
+[U.] util-linux-minimal                                    <unchanged> -> 2.42.4, 2.42.4-man, <unchanged>, +513 KiB
+[U*] wpa_supplicant                                        2.12 -> 2.12.2
+
+ADDED (6)
+[A.] antigravity-ide                                       2.9.0 ×2, 2.9.0-bwrap, 2.9.0-fhsenv-profile, 2.9.0-fhsenv-rootfs, 2.9.0-fish-completions, 2.9.0-init, +573 MiB
+[A.] antigravity-ide-global-storage-modify                 <none>
+[A.] antigravity-ide-wrapper                               <none>
+[A.] hm_.antigravityideargv.json                           <none>
+[A.] hm_.antigravityideextensions.extensionsimmutable.json <none>, +13.1 KiB
+[A.] unit-systemd-coredumpd.service                        <none>
+
+PATHS: 2551 -> 2573 (+196, -174)
+SIZE: 20.6 GiB -> 21.2 GiB (+588 MiB)
+
+NOTE: 5 hidden (--full to show)
