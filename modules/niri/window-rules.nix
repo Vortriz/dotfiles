@@ -50,6 +50,7 @@
                             { match._props.app-id = "^libreoffice-.*$"; }
                             { match._props.title = "^LibreOffice"; }
                             { match._props.app-id = "ONLYOFFICE"; }
+                            { match._props.app-id = "antigravity-ide"; }
                         ];
                     };
                 }
