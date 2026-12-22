@@ -36,5 +36,7 @@
             };
 
             home.file.".antigravity-ide/argv.json".text = config.home.file.".vscode/argv.json".text;
+
+            home.packages = [ pkgs.antigravity-cli ];
         };
 }

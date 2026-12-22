@@ -22,6 +22,7 @@
                 profiles.default = {
                     enableUpdateCheck = false;
                     enableExtensionUpdateCheck = false;
+                    enableMcpIntegration = true;
                 };
             };
 

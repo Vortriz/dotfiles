@@ -8,7 +8,6 @@
             home.packages = with pkgs; [
                 # keep-sorted start
                 android-tools
-                antigravity-cli
                 just
                 libnotify
                 magic-wormhole
