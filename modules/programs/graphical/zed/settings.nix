@@ -19,12 +19,18 @@
                     agent = {
                         default_model = {
                             provider = "copilot";
-                            model = "gpt-4.1";
+                            model = "gpt-4.1"; # [TODO] update this when zed allows the user to choose the goddamn copilot binary
                         };
                         dock = "right";
-                        sidebar_side = "right";
+                        threads_sidebar.position = "right";
                     };
-                    agent_servers.gemini.type = "registry";
+                    agent_servers = {
+                        antigravity-acp = {
+                            type = "custom";
+                            command = lib.getExe pkgs.antigravity-cli;
+                            args = [ "acp" ];
+                        };
+                    };
                     auto_update = false;
                     buffer_font_family = fontName;
                     buffer_font_size = fontSize;
@@ -35,7 +41,10 @@
                         };
                     };
                     cursor_shape = "bar";
-                    edit_predictions.provider = "copilot";
+                    edit_predictions = {
+                        provider = "copilot";
+                        allow_data_collection = "no";
+                    };
                     git.inline_blame.enabled = false;
                     git_panel.dock = "left";
                     icon_theme = "Modern Icons (Dark)";
