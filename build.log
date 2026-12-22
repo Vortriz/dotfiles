@@ -28369,3 +28369,20 @@ PATHS: 2573 -> 2572 (+135, -136)
 SIZE: 21.2 GiB -> 21.2 GiB (+1.18 MiB)
 
 NOTE: 2 hidden (--full to show)
+
+---
+
+22/12/26 11:53:49 AM IST
+<<< /nix/store/65yv0nn8pnwjd38pvwx8cvz8wp5k7a4p-nixos-system-sagittarius-27.05.20261216.23bf328
+>>> /nix/store/61bdgkbq82aw9ygypm98as9y0vf7f1dj-nixos-system-sagittarius-27.05.20261216.23bf328
+
+CHANGED (3)
+[U.] libinput             <unchanged> -> 1.33.1, <unchanged>, +780 KiB
+[U*] niri                 26.04-unstable-2026-12-17, 26.04-unstable-2026-12-17-fish-completions -> 26.04-unstable-2026-12-21, 26.04-unstable-2026-12-21-fish-completions, +182 KiB
+[U.] xwayland-satellite   0.8.3-unstable-2026-12-17, 0.8.3-unstable-2026-12-17-fish-completions, 0.8.3-unstable-2026-12-17-man -> 0.8.3-unstable-2026-12-19, 0.8.3-unstable-2026-12-19-fish-completions, 0.8.3-unstable-2026-12-19-man
+
+REMOVED (1)
+[R.] hm-zotero-extensions <none>
+
+PATHS: 2572 -> 2572 (+45, -45)
+SIZE: 21.2 GiB -> 21.2 GiB (+962 KiB)
