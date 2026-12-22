@@ -7,7 +7,7 @@
     "nixos-hardware": "github:NixOS/nixos-hardware",
     "nixos-plymouth": "github:qboileau/nixos-load-plymouth",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
-    "shyfox": "git+file:///mnt/HOUSE/dev/others/ShyFox?ref=nova",
+    "shyfox": "github:Vortriz/ShyFox",
     "silentSDDM": "github:uiriansan/SilentSDDM",
     "stylix": "github:nix-community/stylix",
     "systems": "github:nix-systems/x86_64-linux",
@@ -37,27 +37,27 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
-    "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
-    "lastModified": 1797414674,
+    "rev": "85679df5b9599b65f9585b2cd0a763839bc3b5e5",
+    "narHash": "sha256-2V/4Rjnoj03zHPd8u4Y1iREXmCli9cF/SktcbP6Ge4I=",
+    "lastModified": 1797895189,
     "public": true
   },
   "nix-index-database": {
     "type": "github",
     "owner": "nix-community",
     "repo": "nix-index-database",
-    "rev": "994c41041a6b4f1e58d01fe07f69a881553678e7",
-    "narHash": "sha256-hhm/mu8BU4J3NYffSz8I7B/NChaKE8M5kbU0f/xFMGY=",
-    "lastModified": 1797180189,
+    "rev": "4894db370ace3c3b695b176365a012301beff053",
+    "narHash": "sha256-Bv8nKtl0ILD7Eat593E3jH4DOqHkiimDMb+G9YbQN5A=",
+    "lastModified": 1797756384,
     "public": true
   },
   "nixos-hardware": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixos-hardware",
-    "rev": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
-    "narHash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368=",
-    "lastModified": 1797081500,
+    "rev": "a0cca0b566343d6e5c76ad8c1a1b1e768b72b5cb",
+    "narHash": "sha256-cTXYf3vrET1tdazd6alHm7/BD+uv3P1EQyZPnpH+RC4=",
+    "lastModified": 1797885235,
     "public": true
   },
   "nixos-plymouth": {
@@ -76,12 +76,17 @@
     "lastModified": 1797460341
   },
   "shyfox": {
-    "type": "git",
-    "url": "file:///mnt/HOUSE/dev/others/ShyFox",
-    "ref": "refs/heads/nova",
-    "rev": "84f5761290e1ddd58b42eb7992add9d36aeb6e8d",
+    "type": "github",
+    "owner": "Vortriz",
+    "repo": "ShyFox",
+    "rev": "8c924ed35535985fa461274f88fd019e856ae0b4",
     "narHash": "sha256-OJU0r1kIYPGWOKkrANp8sljws6OcaygSWp+kCLjm/Ug=",
-    "lastModified": 1796732562
+    "lastModified": 1796792463,
+    "archive": {
+      "hash": "sha256-I54cVv4XSE+CsC7GUKsCUbOGmOxRPaerfPcFxjoTg18=",
+      "outHash": "sha256-OD3aQWDDymYpvHFw52CRyJS5UKpS3ls4w//yoG7sB/M="
+    },
+    "public": true
   },
   "silentSDDM": {
     "type": "github",
@@ -130,9 +135,9 @@
     "type": "github",
     "owner": "Vortriz",
     "repo": "vpkgs",
-    "rev": "070da352d2fe742b5244d35dd1e8595e8320bfee",
-    "narHash": "sha256-tjdDPeGfZF84GX3+I+LHhRQpw7qtO5bYLmlLB861GCs=",
-    "lastModified": 1797567790,
+    "rev": "e2a23547e50ab60cd4462225c6785c8ed50fb399",
+    "narHash": "sha256-ai5H1UYSZRdqwobAGW3Ge50+RRsDgLbgimFWUSQDFOQ=",
+    "lastModified": 1797919192,
     "public": true
   }
 }

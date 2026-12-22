@@ -61,12 +61,12 @@ url = "gh:numtide/treefmt-nix"
 
 [inputs.vpkgs]
 url = "gh:Vortriz/vpkgs"
-group = "cached"
 # url = "local:others/vpkgs"
+group = "cached"
 
 
 # Non-flake
 [inputs.shyfox]
-# url = "gh:Vortriz/ShyFox"
+url = "gh:Vortriz/ShyFox"
+# url = "local:others/ShyFox"
 type = "fetch"
-url = "local:others/ShyFox?ref=nova"
