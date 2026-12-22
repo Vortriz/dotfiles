@@ -28386,3 +28386,16 @@ REMOVED (1)
 
 PATHS: 2572 -> 2572 (+45, -45)
 SIZE: 21.2 GiB -> 21.2 GiB (+962 KiB)
+
+---
+
+22/12/26 01:43:51 PM IST
+<<< /nix/store/61bdgkbq82aw9ygypm98as9y0vf7f1dj-nixos-system-sagittarius-27.05.20261216.23bf328
+>>> /nix/store/a98aian9zlkd889bbwz3ndcf5q3pr2df-nixos-system-sagittarius-27.05.20261216.23bf328
+
+ADDED (2)
+[A.] mcp.json        <none>
+[A.] vscode-user-mcp <none>
+
+PATHS: 2572 -> 2574 (+16, -14)
+SIZE: 21.2 GiB -> 21.2 GiB (+2.09 KiB)
