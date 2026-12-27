@@ -144,19 +144,19 @@
                                 "deleted.background" = "${base0F}1a";
                                 "deleted.border" = "${base0F}80";
                                 "error" = base07;
-                                "error.background" = "${base07}1a";
+                                "error.background" = "${base01}f2";
                                 "error.border" = "${base07}80";
                                 "hidden" = base03;
                                 "hidden.background" = "${base02}1a";
                                 "hidden.border" = base02;
                                 "hint" = base0C;
-                                "hint.background" = "${base0C}1a";
+                                "hint.background" = "${base01}f2";
                                 "hint.border" = "${base0C}80";
                                 "ignored" = base03;
                                 "ignored.background" = "${base02}1a";
                                 "ignored.border" = base02;
                                 "info" = base0D;
-                                "info.background" = "${base0D}1a";
+                                "info.background" = "${base01}f2";
                                 "info.border" = "${base0D}80";
                                 "modified" = base0A;
                                 "modified.background" = "${base0A}1a";
@@ -174,7 +174,7 @@
                                 "unreachable.background" = "${base03}1a";
                                 "unreachable.border" = base03;
                                 "warning" = base0A;
-                                "warning.background" = "${base0A}1a";
+                                "warning.background" = "${base01}f2";
                                 "warning.border" = "${base0A}80";
                                 players = [
                                     {
