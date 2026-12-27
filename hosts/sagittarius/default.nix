@@ -87,7 +87,10 @@
                 hardware = {
                     enableAllFirmware = true;
                     cpu.intel.updateMicrocode = true;
-                    intelgpu.driver = "xe";
+                    intelgpu = {
+                        driver = "xe";
+                        vaapiDriver = "intel-media-driver";
+                    };
                 };
 
                 nix.settings.system-features = [ "gccarch-alderlake" ];
