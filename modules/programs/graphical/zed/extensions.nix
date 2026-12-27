@@ -72,6 +72,14 @@
                         tailwindcss-language-server.binary.arguments = [ "--stdio" ];
                         tombi.binary.arguments = [ "lsp" ];
                         ty.binary.arguments = [ "server" ];
+                        jetls.binary = {
+                            path = lib.getExe (
+                                pkgs.writeShellScriptBin "jetls" ''
+                                    exec distrobox enter acad -- sh -c 'exec "$HOME/.julia/bin/jetls" "$@"' _ "$@"
+                                ''
+                            );
+                            arguments = [ "serve" ];
+                        };
                         # xdg-ninja-ness
                         lemminx.settings.xml.server.workDir = "${config.xdg.cacheHome}/lemminx";
                         vscode-css-language-server.binary = {
