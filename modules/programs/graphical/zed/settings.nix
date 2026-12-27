@@ -40,6 +40,31 @@
                         provider = "copilot";
                         allow_data_collection = "no";
                     };
+                    experimental.permissions = {
+                        default = "prompt";
+                        management = "ask";
+                        resources = [
+                            {
+                                resource = {
+                                    kind = "npm";
+                                    payload = {
+                                        name = "node";
+                                    };
+                                };
+                                management = null;
+                                commands = [
+                                    {
+                                        permission = "denied";
+                                        command = "install";
+                                    }
+                                    {
+                                        permission = "denied";
+                                        command = "latest_version";
+                                    }
+                                ];
+                            }
+                        ];
+                    };
                     git.inline_blame.enabled = false;
                     git_panel.dock = "left";
                     icon_theme = "Modern Icons (Dark)";
