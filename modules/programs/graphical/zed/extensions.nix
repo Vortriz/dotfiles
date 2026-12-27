@@ -62,15 +62,7 @@
                             path = lib.getExe pkgs.astro-language-server;
                             arguments = [ "--stdio" ];
                         };
-                        vscode-css-language-server.binary = {
-                            path = lib.getExe' pkgs.vscode-langservers-extracted "vscode-css-language-server";
-                            arguments = [ "--stdio" ];
-                        };
-                        vscode-html-language-server.binary = {
-                            path = lib.getExe' pkgs.vscode-langservers-extracted "vscode-html-language-server";
-                            arguments = [ "--stdio" ];
-                        };
-                        vscode-json-language-server.binary = {
+                        json-language-server.binary = {
                             path = lib.getExe' pkgs.vscode-langservers-extracted "vscode-json-language-server";
                             arguments = [ "--stdio" ];
                         };
@@ -82,6 +74,14 @@
                         ty.binary.arguments = [ "server" ];
                         # xdg-ninja-ness
                         lemminx.settings.xml.server.workDir = "${config.xdg.cacheHome}/lemminx";
+                        vscode-css-language-server.binary = {
+                            path = lib.getExe' pkgs.vscode-langservers-extracted "vscode-css-language-server";
+                            arguments = [ "--stdio" ];
+                        };
+                        vscode-html-language-server.binary = {
+                            path = lib.getExe' pkgs.vscode-langservers-extracted "vscode-html-language-server";
+                            arguments = [ "--stdio" ];
+                        };
                         # keep-sorted end
                     };
                 };
