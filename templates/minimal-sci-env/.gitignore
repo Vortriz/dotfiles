@@ -1,9 +1,0 @@
-# Nix
-.direnv/
-result*/
-
-# Python
-.venv
-**/__marimo__/session
-**/__pycache__
-.ruff_cache
