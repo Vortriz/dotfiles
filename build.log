@@ -28668,3 +28668,28 @@ PATHS: 2574 -> 2488 (+2459, -2545)
 SIZE: 21.2 GiB -> 20.8 GiB (-409 MiB)
 
 NOTE: 80 hidden (--full to show)
+
+---
+
+30/12/26 12:08:52 PM IST
+<<< /nix/store/kigqxpi6b1yhsq1ii65ibsdrjvl1i0am-nixos-system-sagittarius-27.05.20261226.08188e7
+>>> /nix/store/pz8azmvzp756780pz7416gnwcvhm6h67-nixos-system-sagittarius-27.05.20261228.c4761e9
+
+CHANGED (12)
+[U.] ZotMoov                   1.2.37 -> 1.2.39
+[U.] f2fs-tools                1.16.0, 1.16.0-lib -> 1.17.0, 1.17.0-lib, +152 KiB
+[U.] freerdp                   3.34.2 -> 3.35.0, +212 KiB
+[U.] fzf                       0.76.0, 0.76.0-fish-completions, 0.76.0-man -> 0.77.0, 0.77.0-fish-completions, 0.77.0-man, +107 KiB
+[U.] hyprgraphics              0.8.0 -> 0.9.0, +17.0 KiB
+[U.] libcerf                   3.9 -> 3.10
+[U.] mupdf                     1.28.5, 1.28.5-bin -> 1.28.7, 1.28.7-bin
+[U.] nerd-fonts-fira-code      3.5.0+6.2 -> 3.5.1+6.2, +761 KiB
+[U.] nerd-fonts-jetbrains-mono 3.5.0+2.304 -> 3.5.1+2.304, +3.54 MiB
+[U*] niri                      26.04-unstable-2026-12-26, 26.04-unstable-2026-12-26-fish-completions -> 26.12-unstable-2026-12-29, 26.12-unstable-2026-12-29-fish-completions, -15.4 KiB
+[U.] nixos-system-sagittarius  27.05.20261226.08188e7 -> 27.05.20261228.c4761e9
+[U.] xwayland-satellite        0.8.3-unstable-2026-12-19, 0.8.3-unstable-2026-12-19-fish-completions, 0.8.3-unstable-2026-12-19-man -> 0.8.3-unstable-2026-12-28, 0.8.3-unstable-2026-12-28-fish-completions, 0.8.3-unstable-2026-12-28-man
+
+PATHS: 2488 -> 2488 (+186, -186)
+SIZE: 20.8 GiB -> 20.8 GiB (+5.39 MiB)
+
+NOTE: 5 hidden (--full to show)
