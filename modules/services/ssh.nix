@@ -6,7 +6,8 @@
         }:
         {
             services.openssh = {
-                enable = true;
+                # Only outbound SSH is used; ssh client is installed by default.
+                enable = false;
 
                 settings = {
                     AllowUsers = [ hostConfig.username ];
