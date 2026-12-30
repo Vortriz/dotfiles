@@ -17,11 +17,6 @@
             wayland.windowManager.niri.settings.binds = {
                 "Mod+Shift+Slash".show-hotkey-overlay = [ ];
 
-                "Mod+Alt+W" = {
-                    spawn-sh = getExe scripts.toggle-warp;
-                    _props.hotkey-overlay-title = "Toggle Cloudflare Warp";
-                };
-
                 "Mod+H" = {
                     spawn-sh = getExe scripts.cycle-rr;
                     _props.hotkey-overlay-title = "Toggle refresh rate";
