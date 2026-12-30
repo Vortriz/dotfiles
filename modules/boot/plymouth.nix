@@ -5,6 +5,8 @@
 {
     unify.nixos =
         {
+            config,
+            lib,
             pkgs,
             ...
         }:
@@ -16,10 +18,6 @@
                     themePackages = [
                         inputs.nixos-plymouth.packages.${pkgs.stdenv.hostPlatform.system}.nixos-loading-spin
                     ];
-                    extraConfig = ''
-                        [Daemon]
-                        DeviceScale=an-integer-scaling-factor
-                    '';
                 };
 
                 # max resolution so that loader graphics look good
@@ -32,10 +30,10 @@
                 # Kernel parameters for clean boot
                 kernelParams = [
                     "quiet"
-                    "splash"
                     "rd.udev.log_level=3"
                     "rd.systemd.show_status=auto"
-                ];
+                ]
+                ++ lib.optional config.boot.plymouth.enable "splash";
 
                 loader.timeout = 0;
             };
