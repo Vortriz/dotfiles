@@ -5,7 +5,6 @@
 {
     unify.nixos =
         {
-            config,
             pkgs,
             ...
         }:
@@ -32,7 +31,6 @@
                 ++ (with inputs.vpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system}.fonts; [
                     HelveticaNeueCyr
                     SFMono-Nerd-Font-Ligaturized
-                ])
-                ++ [ config.stylix.fonts.monospace.package ];
+                ]);
         };
 }
