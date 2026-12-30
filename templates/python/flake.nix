@@ -4,10 +4,6 @@
     inputs = {
         nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
         systems.url = "github:nix-systems/x86_64-linux";
-        flake-utils = {
-            url = "github:numtide/flake-utils";
-            inputs.systems.follows = "systems";
-        };
         devshell = {
             url = "github:numtide/devshell";
             inputs.nixpkgs.follows = "nixpkgs";
@@ -17,36 +13,42 @@
     outputs =
         {
             nixpkgs,
-            flake-utils,
+            systems,
             devshell,
             ...
         }:
-        flake-utils.lib.eachDefaultSystem (
-            system:
-            let
-                inherit (nixpkgs) lib;
-
-                pkgs = import nixpkgs {
+        let
+            inherit (nixpkgs) lib;
+            pkgsFor = lib.genAttrs (import systems) (
+                system:
+                import nixpkgs {
                     inherit system;
                     overlays = [ devshell.overlays.default ];
-                };
-            in
-            {
-                formatter = pkgs.treefmt.withConfig {
+                }
+            );
+            forEachSystem = f: lib.genAttrs (import systems) (system: f pkgsFor.${system});
+        in
+        {
+            formatter = forEachSystem (
+                pkgs:
+                pkgs.treefmt.withConfig {
                     runtimeInputs = [ pkgs.nixfmt ];
                     settings.formatter.nixfmt = {
                         command = "nixfmt";
                         includes = [ "*.nix" ];
                         options = [ "--indent=4" ];
                     };
-                };
+                }
+            );
 
-                # Impurely using uv to manage virtual environments
-                devShell =
-                    let
-                        python-pkg = pkgs.python3;
-                    in
-                    pkgs.devshell.mkShell {
+            # Impurely using uv to manage virtual environments
+            devShells = forEachSystem (
+                pkgs:
+                let
+                    python-pkg = pkgs.python3;
+                in
+                {
+                    default = pkgs.devshell.mkShell {
                         name = "python";
                         devshell.motd = "";
 
@@ -81,6 +83,7 @@
 
                         devshell.startup.default.text = "unset PYTHONPATH";
                     };
-            }
-        );
+                }
+            );
+        };
 }
