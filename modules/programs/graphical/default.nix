@@ -14,7 +14,6 @@
                 onlyoffice-desktopeditors
                 pavucontrol
                 pdfpc
-                pear-desktop
                 qbittorrent
                 syncplay
                 telegram-desktop
