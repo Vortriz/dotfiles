@@ -124,13 +124,6 @@
                             desc = "custom-shell as default, block";
                         }
 
-                        # first-non-directory
-                        {
-                            on = "G";
-                            run = "plugin first-non-directory";
-                            desc = "Jumps to the first file";
-                        }
-
                         # jump-to-char
                         {
                             on = "f";
