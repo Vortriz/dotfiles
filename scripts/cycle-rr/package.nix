@@ -1,12 +1,16 @@
 {
+    lib,
     pkgs,
     ...
 }:
-pkgs.writers.writePython3Bin "cycle-rr" {
-    libraries = [ pkgs.python3Packages.desktop-notifier ];
-
-    flakeIgnore = [
-        "F401"
-        "E501"
+pkgs.writers.writeFishBin "cycle-rr" {
+    makeWrapperArgs = [
+        "--prefix"
+        "PATH"
+        ":"
+        "${lib.makeBinPath [
+            pkgs.jaq
+            pkgs.libnotify
+        ]}"
     ];
-} ./cycle-rr.py
+} (builtins.readFile ./cycle-rr.fish)

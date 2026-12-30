@@ -1,10 +1,15 @@
 {
+    lib,
     pkgs,
     ...
 }:
-pkgs.writers.writePython3Bin "close-all" {
-    flakeIgnore = [
-        "F401"
-        "E501"
+pkgs.writers.writeFishBin "close-all" {
+    makeWrapperArgs = [
+        "--prefix"
+        "PATH"
+        ":"
+        "${lib.makeBinPath [
+            pkgs.jaq
+        ]}"
     ];
-} ./close-all.py
+} (builtins.readFile ./close-all.fish)
