@@ -14,7 +14,7 @@
 
             import-tree =
                 path: fileFilter (file: file.hasExt "nix" && !(hasPrefix "_" file.name)) path |> toList;
-            import-mutiple-trees = paths: (map import-tree paths) |> builtins.concatLists;
+            import-multiple-trees = paths: (map import-tree paths) |> builtins.concatLists;
         in
         inputs.flake-parts.lib.mkFlake
             {
@@ -27,7 +27,7 @@
                 imports = [
                     inputs.unify.flakeModule
                 ]
-                ++ (import-mutiple-trees [
+                ++ (import-multiple-trees [
                     ./hosts
                     ./modules
                 ]);
