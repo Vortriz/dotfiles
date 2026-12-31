@@ -7,7 +7,7 @@
         }:
         {
             programs.mcp = {
-                enable = false;
+                enable = true;
 
                 servers = {
                     nixos.command = lib.getExe pkgs.mcp-nixos;

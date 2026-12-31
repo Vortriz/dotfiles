@@ -73,7 +73,22 @@
     "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1155246.0a961f2ba865/nixexprs.tar.zst?lastModified=1798585937&rev=0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
     "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
     "narHash": "sha256-LNNNUudYrY2Rjkjh9I+2lI4ZL5zYsYkN26Wcy152fX0=",
-    "lastModified": 1798585937
+    "lastModified": 1798585937,
+    "patched": {
+      "path": "/nix/store/cw04cl74vm7pdhjpwrxrb3xn8n3v4zmx-source",
+      "narHash": "sha256-qozTks1l5G6I0YXFWXL+YQ/OEowgPyL1YMSIcr9916Q=",
+      "lastModified": 1798585937,
+      "patches": [
+        {
+          "source": "https://github.com/NixOS/nixpkgs/pull/609134",
+          "url": "https://github.com/NixOS/nixpkgs/pull/609134",
+          "file": "patches/nixpkgs/pr-609134.patch",
+          "sha256": "2b90c4aae509d8d80032d6cd891718780137a240523ac83f0b1801d3e32a389e",
+          "head": "99615a609c5f8f2ab7d5da396296c6a1554223fa"
+        }
+      ],
+      "diff": "cc2dd285c5a804b9e50729f8b3e3a9cd5d89a737259e28de14b4da5d079004e0"
+    }
   },
   "shyfox": {
     "type": "github",
@@ -135,9 +150,9 @@
     "type": "github",
     "owner": "Vortriz",
     "repo": "vpkgs",
-    "rev": "88783a57858812aad34cb46333d728c747224328",
-    "narHash": "sha256-iEKxvCAusozUs5F1Dnz1v/qLtFJFzSjIgg0DmmYDDmI=",
-    "lastModified": 1798694976,
+    "rev": "13455202e59a03437e4ab3d07466827bf00d9796",
+    "narHash": "sha256-qXkaEO5IkH9/lP166R+Vpw8XMNwuVowalP0PbrmOyEU=",
+    "lastModified": 1798710739,
     "public": true
   }
 }

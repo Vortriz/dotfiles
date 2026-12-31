@@ -28693,3 +28693,115 @@ PATHS: 2488 -> 2488 (+186, -186)
 SIZE: 20.8 GiB -> 20.8 GiB (+5.39 MiB)
 
 NOTE: 5 hidden (--full to show)
+
+---
+
+31/12/26 03:29:05 PM IST
+<<< /nix/store/pz8azmvzp756780pz7416gnwcvhm6h67-nixos-system-sagittarius-27.05.20261228.c4761e9
+>>> /nix/store/7235hk0ng44hsla69kn496grqazp5ymh-nixos-system-sagittarius-27.05.20261229.dirty
+
+CHANGED (14)
+[U.] doi2bib3                             1.8.1-unstable-2026-11-10, 1.8.1-unstable-2026-11-10-fish-completions -> 1.8.5-unstable-2026-12-30, 1.8.5-unstable-2026-12-30-fish-completions
+[U.] fastfetch                            2.72.0, 2.72.0-fish-completions, 2.72.0-man -> 2.73.1, 2.73.1-fish-completions, 2.73.1-man
+[U.] fastfetch-unwrapped                  2.72.0, 2.72.0-man -> 2.73.1, 2.73.1-man, +48.7 KiB
+[U.] glycin-loaders                       2.2.3 -> 2.2.6
+[U.] hyprlock                             0.9.7, 0.9.7-fish-completions -> 0.9.8, 0.9.8-fish-completions, +16.0 KiB
+[U.] intel-compute-runtime                26.40.40196.8 -> 26.44.40734.8, +1.35 MiB
+[U.] intel-graphics-compiler              2.42.6 -> 2.43.9, -4.20 MiB
+[U.] libcpuid                             0.8.1 -> 0.8.2, +12.0 KiB
+[U.] loupe                                51.0, 51.0-fish-completions -> 51.2, 51.2-fish-completions, +52.0 KiB
+[U.] nixos-system-sagittarius             27.05.20261228.c4761e9 -> 27.05.20261229.dirty
+[U.] obsidian                             1.15.1, 1.15.1-fish-completions -> 1.16.2, 1.16.2-fish-completions, +907 KiB
+[U.] squashfuse                           0.6.5 -> 0.6.6
+[U.] tombi                                1.12.6 -> 1.12.10, +453 KiB
+[U.] vesktop                              1.7.2, 1.7.2-fish-completions -> 1.7.3, 1.7.3-fish-completions
+
+ADDED (67)
+[A.] mcp-nixos                            3.0.2, +746 KiB
+[A.] mcp.json                             <none>
+[A.] python3.14-aiofile                   3.12.3, +175 KiB
+[A.] python3.14-annotated-types           0.8.0, +112 KiB
+[A.] python3.14-anyio                     4.16.0, +2.32 MiB
+[A.] python3.14-authlib                   1.9.1, +2.88 MiB
+[A.] python3.14-beartype                  0.23.1, +11.1 MiB
+[A.] python3.14-beautifulsoup4            4.15.0, +1.24 MiB
+[A.] python3.14-cachetools                7.1.7, +243 KiB
+[A.] python3.14-caio                      0.12.10, +394 KiB
+[A.] python3.14-cyclopts                  5.10.0, +3.74 MiB
+[A.] python3.14-deprecated                3.0.1, +235 KiB
+[A.] python3.14-docstring-parser          0.18.0, +286 KiB
+[A.] python3.14-email-validator           2.3.0, +219 KiB
+[A.] python3.14-exceptiongroup            1.3.1, +160 KiB
+[A.] python3.14-fastmcp                   3.4.18, +24.5 KiB
+[A.] python3.14-fastmcp-slim              3.4.18, +9.54 MiB
+[A.] python3.14-griffelib                 2.3.2, +2.30 MiB
+[A.] python3.14-h11                       0.16.0, +307 KiB
+[A.] python3.14-httpcore                  1.0.9, +1.07 MiB
+[A.] python3.14-httpx                     0.28.1, +1.08 MiB
+[A.] python3.14-httpx-sse                 0.4.3, +61.0 KiB
+[A.] python3.14-jaraco-classes            3.4.0, +53.7 KiB
+[A.] python3.14-jaraco-context            6.1.2, +60.2 KiB
+[A.] python3.14-jaraco-functools          4.6.0, +83.8 KiB
+[A.] python3.14-jeepney                   0.9, +608 KiB
+[A.] python3.14-joserfc                   1.7.7, +995 KiB
+[A.] python3.14-jsonpath-ng               1.15.0, +1.11 MiB
+[A.] python3.14-jsonref                   1.1.0, +92.2 KiB
+[A.] python3.14-jsonschema                4.26.0, +1.43 MiB
+[A.] python3.14-jsonschema-path           0.5.0, +218 KiB
+[A.] python3.14-jsonschema-specifications 2025.9.1, +65.2 KiB
+[A.] python3.14-keyring                   25.7.0, +398 KiB
+[A.] python3.14-markdown-it-py            4.2.0, +881 KiB
+[A.] python3.14-mcp                       1.30.0, +3.10 MiB
+[A.] python3.14-mdurl                     0.1.2, +68.0 KiB
+[A.] python3.14-more-itertools            11.2.1, +806 KiB
+[A.] python3.14-openapi-pydantic          0.5.1, +667 KiB
+[A.] python3.14-opentelemetry-api         1.43.0, +760 KiB
+[A.] python3.14-pathable                  0.6.0, +209 KiB
+[A.] python3.14-platformdirs              4.14.5, +640 KiB
+[A.] python3.14-ply                       3.11, +598 KiB
+[A.] python3.14-py-key-value-aio          0.4.5, +2.18 MiB
+[A.] python3.14-pydantic                  2.14.4, +6.33 MiB
+[A.] python3.14-pydantic-core             2.50.5, +5.81 MiB
+[A.] python3.14-pydantic-settings         2.16.2, +1021 KiB
+[A.] python3.14-pygments                  2.21.0, +13.0 MiB
+[A.] python3.14-pyjwt                     2.15.1, +423 KiB
+[A.] python3.14-pyperclip                 1.11.0, +94.6 KiB
+[A.] python3.14-python-dotenv             1.2.4, +198 KiB
+[A.] python3.14-python-multipart          0.0.34, +313 KiB
+[A.] python3.14-pyyaml                    6.0.4, +1.03 MiB
+[A.] python3.14-referencing               0.37.0, +430 KiB
+[A.] python3.14-rich                      15.0.0, +4.56 MiB
+[A.] python3.14-rich-rst                  2.1.0, +3.61 MiB
+[A.] python3.14-rpds-py                   2026.9.1, +736 KiB
+[A.] python3.14-secretstorage             3.5.0, +140 KiB
+[A.] python3.14-soupsieve                 4.0.1, +663 KiB
+[A.] python3.14-sse-starlette             3.4.5, +114 KiB
+[A.] python3.14-starlette                 1.10.0, +1.18 MiB
+[A.] python3.14-typing-inspection         0.4.5, +136 KiB
+[A.] python3.14-uncalled-for              0.6.2, +200 KiB
+[A.] python3.14-uvicorn                   0.54.0, +1.17 MiB
+[A.] python3.14-watchfiles                1.3.0, +1.00 MiB
+[A.] python3.14-websockets                17.4, +2.57 MiB
+[A.] python3.14-wrapt                     2.5.1, +850 KiB
+[A.] vscode-user-mcp                      <none>
+
+REMOVED (14)
+[R.] X-Restart-Triggers-sshd              <none>
+[R.] python3.14-bidict                    0.24.1, -283 KiB
+[R.] python3.14-dbus-fast                 5.2.0, -3.33 MiB
+[R.] python3.14-desktop-notifier          6.3.0, -339 KiB
+[R.] python3.14-immutabledict             4.3.1, -45.0 KiB
+[R.] ssh-root-provision.conf              <none>
+[R.] sshd.conf-final                      <none>
+[R.] toggle-warp                          <none>
+[R.] unit-script-sshd-keygen-start        <none>
+[R.] unit-sshd-.service                   <none>
+[R.] unit-sshd-keygen.service             <none>
+[R.] unit-sshd-vsock-.service             <none>
+[R.] unit-sshd-vsock.socket               <none>
+[R.] unit-sshd.service                    <none>
+
+PATHS: 2488 -> 2540 (+237, -185)
+SIZE: 20.8 GiB -> 20.9 GiB (+91.4 MiB)
+
+NOTE: 11 hidden (--full to show)
