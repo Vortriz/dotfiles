@@ -2,6 +2,8 @@
     unify.home = {
         programs.firefox.policies = {
             # keep-sorted start
+            AutofillAddressEnabled = false;
+            AutofillCreditCardEnabled = false;
             DisableFirefoxStudies = true;
             DisablePocket = true;
             DisableTelemetry = true;

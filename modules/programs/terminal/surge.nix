@@ -21,9 +21,9 @@
                 network.max_connections_per_host = 16;
             };
 
-            programs.firefox.policies.ExtensionSettings = builtins.listToAttrs [
-                (lib'.extension "surge" "surge@surge-downloader.com")
-            ];
+            programs.firefox.policies.ExtensionSettings = {
+                "surge@surge-downloader.com" = lib'.extension "surge";
+            };
 
             wayland.windowManager.niri.settings._children = [
                 { spawn-sh-at-startup = "${lib.getExe pkgs.surge-downloader} server"; }
