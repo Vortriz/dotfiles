@@ -41,6 +41,11 @@ url = "gh:nix-community/home-manager"
 [inputs.git-hooks]
 url = "gh:cachix/git-hooks.nix"
 
+
+[inputs.base16]
+url = "gh:SenchoPens/base16.nix"
+patches = ["https://github.com/SenchoPens/base16.nix/pull/28"]
+
 [inputs.nix-index-database]
 url = "gh:nix-community/nix-index-database"
 
@@ -56,7 +61,7 @@ url = "gh:uiriansan/SilentSDDM"
 
 [inputs.stylix]
 url = "gh:nix-community/stylix"
-frozen = "e58bc9045048a20e8e69198b698924c3eac045e5"
+follows = {base16 = "base16"}
 
 [inputs.treefmt-nix]
 url = "gh:numtide/treefmt-nix"
