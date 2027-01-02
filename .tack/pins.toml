@@ -24,6 +24,7 @@ exclude_follow = ["nixpkgs"]
 # Core
 [inputs.nixpkgs]
 url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+patches = ["https://github.com/NixOS/nixpkgs/pull/609797"]
 
 [inputs.systems]
 url = "gh:nix-systems/x86_64-linux"
